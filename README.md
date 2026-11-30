@@ -185,7 +185,7 @@ Official ASUSE 2023–24 source files + survey documentation
 
 ### Notebook 1 — Data engineering and dataset construction
 
-**File:** `01_ASUSE_Data_Engineering_and_Dataset_Construction.ipynb`
+**File:** - [Open in Google Colab](https://colab.research.google.com/drive/1VnOe-m52gsfXlSbrYPh1Z32gPHTZbCh3?usp=sharing)
 
 Responsibilities:
 
@@ -516,7 +516,7 @@ The table below reflects the current project record. “Implemented/documented�
 
 Add the two shareable Colab URLs below once notebook sharing permissions are set to the intended audience.
 
-- **Notebook 1 — Data Engineering and Dataset Construction:** `PASTE_COLAB_NOTEBOOK_1_LINK_HERE`
+- **Notebook 1 — Data Engineering and Dataset Construction:** - [Open in Google Colab](https://colab.research.google.com/drive/1VnOe-m52gsfXlSbrYPh1Z32gPHTZbCh3?usp=sharing)
 - **Notebook 2 — Productivity Experiments and Model Evaluation:** `PASTE_COLAB_NOTEBOOK_2_LINK_HERE`
 
 ### Dataset and documentation
@@ -530,7 +530,6 @@ Add the two shareable Colab URLs below once notebook sharing permissions are set
 
 - **Research manuscript:** `ADD_FINAL_PAPER_LINK_HERE`
 - **Project demonstration video:** [Watch / Open the Project Demo](https://drive.google.com/drive/folders/1qQdqVPBbxVrnVAdJ3jCZ1AT3zzPYjL8G?usp=sharing)
-- **Repository:** `ADD_GITHUB_REPOSITORY_LINK_HERE`
 
 ---
 
