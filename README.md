@@ -6,7 +6,7 @@
 **Predictive modelling · Survey-weighted evaluation · Explainable machine learning · Economic analysis · Reproducible research**
 
 > This repository studies establishment-level labour productivity in India's unincorporated non-agricultural sector. It combines a documented survey-data engineering workflow with predictive modelling, survey-weighted evaluation, model interpretation, subgroup diagnostics, robustness checks and a frozen historical test-set record.
-> ### Demonstration
+### Demonstration
 - **Project demonstration video:** [Watch / Open the Project Demo](https://drive.google.com/drive/folders/1qQdqVPBbxVrnVAdJ3jCZ1AT3zzPYjL8G?usp=sharing)
 
 ---
