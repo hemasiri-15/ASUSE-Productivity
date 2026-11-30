@@ -529,7 +529,7 @@ Add the two shareable Colab URLs below once notebook sharing permissions are set
 ### Research paper and demonstration
 
 - **Research manuscript:** `ADD_FINAL_PAPER_LINK_HERE`
-- **Project demonstration video:** `ADD_PUBLIC_DEMO_VIDEO_LINK_HERE`
+- **Project demonstration video:** `[Watch / Open the Project Demo](https://drive.google.com/drive/folders/1qQdqVPBbxVrnVAdJ3jCZ1AT3zzPYjL8G?usp=sharing)`
 - **Repository:** `ADD_GITHUB_REPOSITORY_LINK_HERE`
 
 ---
