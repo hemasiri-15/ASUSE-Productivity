@@ -8,7 +8,8 @@
 > This repository studies establishment-level labour productivity in India's unincorporated non-agricultural sector. It combines a documented survey-data engineering workflow with predictive modelling, survey-weighted evaluation, model interpretation, subgroup diagnostics, robustness checks and a frozen historical test-set record.
 ### Demonstration
 - **Project demonstration video:** [Watch / Open the Project Demo](https://drive.google.com/drive/folders/1qQdqVPBbxVrnVAdJ3jCZ1AT3zzPYjL8G?usp=sharing)
-
+- **Notebook 1 — Data engineering and dataset construction:** - [Open in Google Colab](https://colab.research.google.com/drive/1VnOe-m52gsfXlSbrYPh1Z32gPHTZbCh3?usp=sharing)
+- **Notebook 2 — Experiments and model evaluation:** - [Open in Google Colab](https://colab.research.google.com/drive/19v6xEsPhWcAO7lxSsj7bnAsmZNBA_6Cf?usp=sharing)
 ---
 
 ## Contents
