@@ -1,0 +1,66 @@
+{
+  "id": "E22_extreme_error_profiles",
+  "path": "experiments/E22_extreme_error_profiles",
+  "completed": true,
+  "config": null,
+  "metrics": null,
+  "interpretation": null,
+  "aggregate_tables": [
+    {
+      "name": "E22_categorical_feature_profile",
+      "file": "research-data/experiments/E22_extreme_error_profiles/E22_categorical_feature_profile.json",
+      "rows": 338,
+      "columns": [
+        "feature",
+        "group",
+        "category",
+        "weighted_count",
+        "weighted_share",
+        "n"
+      ]
+    },
+    {
+      "name": "E22_extreme_error_comparison",
+      "file": "research-data/experiments/E22_extreme_error_profiles/E22_extreme_error_comparison.json",
+      "rows": 6,
+      "columns": [
+        "Unnamed: 0",
+        "n",
+        "weight_sum",
+        "mean_target",
+        "weighted_mean_target",
+        "mean_prediction",
+        "weighted_mean_prediction",
+        "mean_residual",
+        "weighted_mean_residual",
+        "mean_absolute_error",
+        "weighted_MAE",
+        "RMSE",
+        "weighted_RMSE",
+        "median_absolute_error",
+        "p90_absolute_error",
+        "p95_absolute_error",
+        "p99_absolute_error"
+      ]
+    },
+    {
+      "name": "E22_numeric_feature_profile",
+      "file": "research-data/experiments/E22_extreme_error_profiles/E22_numeric_feature_profile.json",
+      "rows": 11,
+      "columns": [
+        "feature",
+        "extreme_n_nonmissing",
+        "rest_n_nonmissing",
+        "extreme_mean",
+        "rest_mean",
+        "extreme_weighted_mean",
+        "rest_weighted_mean",
+        "extreme_median",
+        "rest_median",
+        "extreme_missing_rate",
+        "rest_missing_rate"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

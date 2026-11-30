@@ -1,0 +1,60 @@
+{
+  "id": "E05a",
+  "path": "experiments/E05_feature_ablation/E05a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E05a",
+    "name": "Feature-group ablations",
+    "question": "How much does each feature group contribute?",
+    "stage": "10",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T09:32:53+00:00",
+    "model": "reference model",
+    "validation": "train -> val",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E05a: Feature-group ablations\n\n**Question.** How much does each feature group contribute?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** drop_establishment:+0.1064; drop_workforce:+0.0199; drop_finance:+0.0032; drop_capital:+0.0352; drop_ict:+0.0010\n\n**Observation (code-level, not a substantive finding):** Positive delta = worse without the group. Intervals: PSU-cluster paired bootstrap.\n\n**Limitations:** Associational. Correlated groups share signal, so drop-one understates joint importance. Single model fit per spec.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "ablation_results",
+      "file": "research-data/experiments/E05a/ablation_results.json",
+      "rows": 15,
+      "columns": [
+        "spec",
+        "groups",
+        "n_features",
+        "family",
+        "weighted_fit",
+        "weights_applied",
+        "n_train_used",
+        "n_val",
+        "fit_seconds",
+        "train_MAE",
+        "train_RMSE",
+        "train_MedAE",
+        "train_R2",
+        "train_wMAE",
+        "train_wRMSE",
+        "train_wR2",
+        "train_wMedAE",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE",
+        "gap_RMSE_val_minus_train",
+        "delta_vs_all",
+        "delta_lo",
+        "delta_hi"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

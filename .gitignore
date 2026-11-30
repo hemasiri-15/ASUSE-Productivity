@@ -18,3 +18,45 @@ rclone.conf
 # OS files
 .DS_Store
 Thumbs.db
+
+# Node / React / Vite
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Python environments and caches
+.venv*/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local logs
+*.log
+
+# Raw survey data - do not publish restricted source data
+data/raw/
+datasets/raw/
+
+# ASUSE registered-access source microdata
+research_archive/ASUSE_Productivity_Research/data/ASUSE_DATA_2023_24_CSV.zip
+research_archive/ASUSE_Productivity_Research/data/extracted/
+
+# Establishment-level master data and working checkpoints
+research_archive/ASUSE_Productivity_Research/results/ASUSE_Research_Master_Dataset*
+research_archive/ASUSE_Productivity_Research/results/cache/
+research_archive/ASUSE_Productivity_Research/results/analysis/checkpoints/
+
+# Row-level prediction and validation artifacts
+**/test_predictions.parquet
+**/validation_predictions.parquet
+**/val_predictions.parquet

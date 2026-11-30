@@ -1,0 +1,26 @@
+[
+  {
+    "weighted_fit": true,
+    "weights_applied": true,
+    "n_train_used": 303066,
+    "n_val": 100500,
+    "fit_seconds": 58.0,
+    "train_MAE": 0.3904547191,
+    "train_RMSE": 0.6153138159,
+    "train_MedAE": 0.295851348,
+    "train_R2": 0.5849593258,
+    "train_wMAE": 0.3571892236,
+    "train_wRMSE": 0.5502806458,
+    "train_wR2": 0.6976209634,
+    "train_wMedAE": 0.2675045455,
+    "val_MAE": 0.4064313641,
+    "val_RMSE": 0.6535482595,
+    "val_MedAE": 0.3059223192,
+    "val_R2": 0.5296453488,
+    "val_wMAE": 0.4088931423,
+    "val_wRMSE": 0.6398955568,
+    "val_wR2": 0.5778505256,
+    "val_wMedAE": 0.3094904365,
+    "gap_RMSE_val_minus_train": 0.0382344436
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "baseline": "train median",
+    "val_MAE": 0.6711,
+    "val_RMSE": 0.9653,
+    "val_MedAE": 0.5087,
+    "val_R2": -0.0261,
+    "val_wMAE": 0.7312,
+    "val_wRMSE": 1.0235,
+    "val_wR2": -0.08,
+    "val_wMedAE": 0.5535
+  },
+  {
+    "baseline": "weighted median",
+    "val_MAE": 0.6805,
+    "val_RMSE": 0.9531,
+    "val_MedAE": 0.548,
+    "val_R2": -0.0003,
+    "val_wMAE": 0.7233,
+    "val_wRMSE": 0.995,
+    "val_wR2": -0.0207,
+    "val_wMedAE": 0.5832
+  },
+  {
+    "baseline": "unweighted group mean: broad_activity",
+    "val_MAE": 0.6727,
+    "val_RMSE": 0.9408,
+    "val_MedAE": 0.5431,
+    "val_R2": 0.0254,
+    "val_wMAE": 0.6971,
+    "val_wRMSE": 0.9615,
+    "val_wR2": 0.0469,
+    "val_wMedAE": 0.5622
+  },
+  {
+    "baseline": "unweighted group mean: rural_urban",
+    "val_MAE": 0.6797,
+    "val_RMSE": 0.9476,
+    "val_MedAE": 0.549,
+    "val_R2": 0.0113,
+    "val_wMAE": 0.7103,
+    "val_wRMSE": 0.9779,
+    "val_wR2": 0.0141,
+    "val_wMedAE": 0.5705
+  },
+  {
+    "baseline": "unweighted group mean: broad_activityxrural_urban",
+    "val_MAE": 0.6687,
+    "val_RMSE": 0.9352,
+    "val_MedAE": 0.5413,
+    "val_R2": 0.0368,
+    "val_wMAE": 0.6817,
+    "val_wRMSE": 0.946,
+    "val_wR2": 0.0773,
+    "val_wMedAE": 0.5473
+  },
+  {
+    "baseline": "simple OLS on asinh_assets_owned",
+    "val_MAE": 0.6636,
+    "val_RMSE": 0.9269,
+    "val_MedAE": 0.5395,
+    "val_R2": 0.0539,
+    "val_wMAE": 0.7011,
+    "val_wRMSE": 0.9593,
+    "val_wR2": 0.0513,
+    "val_wMedAE": 0.5728
+  }
+]

@@ -1,0 +1,207 @@
+[
+  {
+    "feature": "nic2",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "ownership_204",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "rural_urban",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "nss_region",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "location_212",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "social_group_207",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "education_205",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "years_operation_214",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "bank_account_211",
+    "selection_frequency": 1.0,
+    "group": "finance"
+  },
+  {
+    "feature": "asinh_inventory",
+    "selection_frequency": 1.0,
+    "group": "capital"
+  },
+  {
+    "feature": "ict_use_count",
+    "selection_frequency": 1.0,
+    "group": "ict"
+  },
+  {
+    "feature": "months_operated_217",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "hours_per_day_218",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "tech_course",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "registered",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_256",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_252",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "asinh_loans",
+    "selection_frequency": 1.0,
+    "group": "finance"
+  },
+  {
+    "feature": "asinh_interest",
+    "selection_frequency": 1.0,
+    "group": "finance"
+  },
+  {
+    "feature": "part_time_share",
+    "selection_frequency": 1.0,
+    "group": "workforce"
+  },
+  {
+    "feature": "female_worker_share",
+    "selection_frequency": 1.0,
+    "group": "workforce"
+  },
+  {
+    "feature": "act_263",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_264",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_261",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_262",
+    "selection_frequency": 1.0,
+    "group": "establishment"
+  },
+  {
+    "feature": "asinh_assets_owned",
+    "selection_frequency": 1.0,
+    "group": "capital"
+  },
+  {
+    "feature": "asinh_land",
+    "selection_frequency": 1.0,
+    "group": "capital"
+  },
+  {
+    "feature": "franchisee",
+    "selection_frequency": 0.9,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_257",
+    "selection_frequency": 0.9,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_258",
+    "selection_frequency": 0.85,
+    "group": "establishment"
+  },
+  {
+    "feature": "est_type",
+    "selection_frequency": 0.85,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_255",
+    "selection_frequency": 0.8,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_260",
+    "selection_frequency": 0.75,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_254",
+    "selection_frequency": 0.75,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_253",
+    "selection_frequency": 0.7,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_251",
+    "selection_frequency": 0.65,
+    "group": "establishment"
+  },
+  {
+    "feature": "uses_computer",
+    "selection_frequency": 0.6,
+    "group": "ict"
+  },
+  {
+    "feature": "broad_activity",
+    "selection_frequency": 0.5,
+    "group": "establishment"
+  },
+  {
+    "feature": "uses_internet",
+    "selection_frequency": 0.5,
+    "group": "ict"
+  },
+  {
+    "feature": "nature_operation_216",
+    "selection_frequency": 0.2,
+    "group": "establishment"
+  },
+  {
+    "feature": "act_259",
+    "selection_frequency": 0.2,
+    "group": "establishment"
+  }
+]

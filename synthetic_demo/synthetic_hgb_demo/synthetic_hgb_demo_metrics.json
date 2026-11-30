@@ -1,0 +1,57 @@
+{
+  "provenance": "SYNTHETIC ONLY \u2014 not ASUSE data and not a research result",
+  "random_seed": 20261129,
+  "source_shape": [
+    4010,
+    17
+  ],
+  "clean_shape": [
+    4000,
+    17
+  ],
+  "exact_duplicate_rows_removed": 8,
+  "conflicting_identifier_groups_quarantined": 1,
+  "train_rows": 2400,
+  "validation_rows": 800,
+  "heldout_test_rows_not_used": 800,
+  "train_psus": 120,
+  "validation_psus": 40,
+  "heldout_test_psus_not_used": 40,
+  "psu_overlap": 0,
+  "baseline_validation": {
+    "weighted_RMSE": 1.0264126396014321,
+    "weighted_MAE": 0.45596697363137556,
+    "weighted_R2": -0.0026383425327269894
+  },
+  "HGB_validation": {
+    "weighted_RMSE": 1.0123476120695991,
+    "weighted_MAE": 0.42590059809533315,
+    "weighted_R2": 0.024651879575314894
+  },
+  "HGB_selected_configuration": {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 5,
+    "min_samples_leaf": 100,
+    "l2_regularization": 10.0,
+    "max_iter": 100,
+    "early_stopping": false
+  },
+  "HGB_candidate_count": 60,
+  "unweighted_validation_MAE": 0.4142428098379582,
+  "unweighted_validation_RMSE": 0.9328593949574866,
+  "unweighted_validation_R2": 0.04006919567825995,
+  "software": {
+    "scikit_learn": "1.8.0"
+  },
+  "test_used": false,
+  "validation_beats_weighted_mean_baseline": true,
+  "Ridge_validation_same_split": {
+    "weighted_RMSE": 1.006103478170984,
+    "weighted_MAE": 0.41499117980037153,
+    "weighted_R2": 0.03664661750543219
+  },
+  "Ridge_is_synthetic_comparator_not_ASUSE_result": true,
+  "best_HGB_weighted_RMSE_improvement_vs_baseline_pct": 1.370309268336234,
+  "saved_model_reload_inference_check": "PASS",
+  "saved_model_sha256": "59cb39f8d34045295dbefd0a85ab035142e9f774b197b8eae8d95808e47d1563"
+}

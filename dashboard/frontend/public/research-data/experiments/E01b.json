@@ -1,0 +1,108 @@
+{
+  "id": "E01b",
+  "path": "experiments/E01_baselines/E01b",
+  "completed": true,
+  "config": {
+    "experiment_id": "E01b",
+    "name": "Extended baselines",
+    "question": "How do median, sector, location and simple-linear baselines perform?",
+    "stage": "E01b",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T07:38:38+00:00",
+    "model": "median / group mean / simple OLS",
+    "validation": "train -> val PSU-grouped",
+    "hypothesis": "Group-mean baselines capture a modest share of variance; any useful model must beat them on validation PSUs.",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": [
+    {
+      "baseline": "train median",
+      "val_MAE": 0.6711360567475168,
+      "val_RMSE": 0.9653040911483147,
+      "val_MedAE": 0.5087247808996409,
+      "val_R2": -0.02612061284379341,
+      "val_wMAE": 0.7312372843221919,
+      "val_wRMSE": 1.023492258957003,
+      "val_wR2": -0.07998366893568831,
+      "val_wMedAE": 0.5534508165631262
+    },
+    {
+      "baseline": "weighted median",
+      "val_MAE": 0.6804641387624989,
+      "val_RMSE": 0.9530907653652252,
+      "val_MedAE": 0.5479614077686463,
+      "val_R2": -0.0003192847487032413,
+      "val_wMAE": 0.7233114312243034,
+      "val_wRMSE": 0.9949832072419259,
+      "val_wR2": -0.020656406271104988,
+      "val_wMedAE": 0.583230235335904
+    },
+    {
+      "baseline": "unweighted group mean: broad_activity",
+      "val_MAE": 0.6726951600420724,
+      "val_RMSE": 0.9407763878033119,
+      "val_MedAE": 0.543125171873049,
+      "val_R2": 0.025362907643188715,
+      "val_wMAE": 0.6971004496382174,
+      "val_wRMSE": 0.9614978875068665,
+      "val_wR2": 0.046886255187626125,
+      "val_wMedAE": 0.562233636254609
+    },
+    {
+      "baseline": "unweighted group mean: rural_urban",
+      "val_MAE": 0.6797399858177121,
+      "val_RMSE": 0.947553271988154,
+      "val_MedAE": 0.5490430909351902,
+      "val_R2": 0.011270733654267229,
+      "val_wMAE": 0.7102873833153818,
+      "val_wRMSE": 0.977891537788346,
+      "val_wR2": 0.014107779520952879,
+      "val_wMedAE": 0.5705136174149601
+    },
+    {
+      "baseline": "unweighted group mean: broad_activityxrural_urban",
+      "val_MAE": 0.6687227384844049,
+      "val_RMSE": 0.9352483047788529,
+      "val_MedAE": 0.5412993803642259,
+      "val_R2": 0.03678335787342901,
+      "val_wMAE": 0.6817009296500837,
+      "val_wRMSE": 0.946028242547225,
+      "val_wR2": 0.07730903582456028,
+      "val_wMedAE": 0.5472776130654378
+    },
+    {
+      "baseline": "simple OLS on asinh_assets_owned",
+      "val_MAE": 0.6635853043269407,
+      "val_RMSE": 0.9269248308968834,
+      "val_MedAE": 0.5394520425004119,
+      "val_R2": 0.05385183586200226,
+      "val_wMAE": 0.701055095242342,
+      "val_wRMSE": 0.9592560347824366,
+      "val_wR2": 0.05132568169919838,
+      "val_wMedAE": 0.5727698238940171
+    }
+  ],
+  "interpretation": "# E01b: Extended baselines\n\n**Question.** How do median, sector, location and simple-linear baselines perform?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** best wRMSE=0.9460\n\n**Observation (code-level, not a substantive finding):** Further benchmark floor recorded.\n\n**Limitations:** Validation only; the OLS baseline uses one capital variable by design.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "metrics",
+      "file": "research-data/experiments/E01b/metrics.json",
+      "rows": 6,
+      "columns": [
+        "baseline",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

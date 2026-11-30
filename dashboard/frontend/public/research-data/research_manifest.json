@@ -1,0 +1,574 @@
+{
+  "project": "ASUSE 2023-24 Enterprise Productivity Research",
+  "evidence_policy": {
+    "raw_establishment_records_exported": false,
+    "individual_test_predictions_exported": false,
+    "test_set_recomputed": false,
+    "only_saved_research_outputs": true
+  },
+  "tables": [
+    {
+      "name": "T10_split_comparison",
+      "file": "research-data/tables/T10_split_comparison.json",
+      "rows": 6,
+      "columns": [
+        "split",
+        "seed",
+        "val_RMSE",
+        "val_wRMSE",
+        "val_R2",
+        "psu_overlap"
+      ],
+      "source": "paper_tables/T10_split_comparison.csv"
+    },
+    {
+      "name": "T11_intervals",
+      "file": "research-data/tables/T11_intervals.json",
+      "rows": 3,
+      "columns": [
+        "method",
+        "nominal",
+        "coverage",
+        "mean_width",
+        "w_coverage",
+        "w_mean_width",
+        "pinball_lo",
+        "pinball_hi"
+      ],
+      "source": "paper_tables/T11_intervals.csv"
+    },
+    {
+      "name": "T12_association_wls",
+      "file": "research-data/tables/T12_association_wls.json",
+      "rows": 7,
+      "columns": [
+        "term",
+        "coef",
+        "se_psu_cluster_robust",
+        "ci_lo",
+        "ci_hi",
+        "label"
+      ],
+      "source": "paper_tables/T12_association_wls.csv"
+    },
+    {
+      "name": "T1_baselines",
+      "file": "research-data/tables/T1_baselines.json",
+      "rows": 8,
+      "columns": [
+        "baseline",
+        "note",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE"
+      ],
+      "source": "paper_tables/T1_baselines.csv"
+    },
+    {
+      "name": "T1b_baselines_extended",
+      "file": "research-data/tables/T1b_baselines_extended.json",
+      "rows": 6,
+      "columns": [
+        "baseline",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE"
+      ],
+      "source": "paper_tables/T1b_baselines_extended.csv"
+    },
+    {
+      "name": "T2_model_comparison",
+      "file": "research-data/tables/T2_model_comparison.json",
+      "rows": 8,
+      "columns": [
+        "family",
+        "weighted_fit",
+        "n_train_used",
+        "train_RMSE",
+        "val_RMSE",
+        "val_MAE",
+        "val_R2",
+        "val_wRMSE",
+        "val_wMAE",
+        "val_wR2",
+        "gap_RMSE_val_minus_train"
+      ],
+      "source": "paper_tables/T2_model_comparison.csv"
+    },
+    {
+      "name": "T3_ablation",
+      "file": "research-data/tables/T3_ablation.json",
+      "rows": 15,
+      "columns": [
+        "spec",
+        "n_features",
+        "val_wRMSE",
+        "delta_vs_all",
+        "delta_lo",
+        "delta_hi"
+      ],
+      "source": "paper_tables/T3_ablation.csv"
+    },
+    {
+      "name": "T3b_pairwise_ablation",
+      "file": "research-data/tables/T3b_pairwise_ablation.json",
+      "rows": 10,
+      "columns": [
+        "spec",
+        "n_features",
+        "val_wRMSE",
+        "delta_vs_all",
+        "delta_lo",
+        "delta_hi"
+      ],
+      "source": "paper_tables/T3b_pairwise_ablation.csv"
+    },
+    {
+      "name": "T4_sensitivity",
+      "file": "research-data/tables/T4_sensitivity.json",
+      "rows": 6,
+      "columns": [
+        "variant",
+        "label",
+        "val_wRMSE",
+        "delta_vs_baseline",
+        "delta_lo",
+        "delta_hi"
+      ],
+      "source": "paper_tables/T4_sensitivity.csv"
+    },
+    {
+      "name": "T4b_target_sample_sensitivity",
+      "file": "research-data/tables/T4b_target_sample_sensitivity.json",
+      "rows": 8,
+      "columns": [
+        "analysis",
+        "n",
+        "wRMSE",
+        "wMAE",
+        "wR2",
+        "note"
+      ],
+      "source": "paper_tables/T4b_target_sample_sensitivity.csv"
+    },
+    {
+      "name": "T5_subgroups",
+      "file": "research-data/tables/T5_subgroups.json",
+      "rows": 94,
+      "columns": [
+        "dimension",
+        "level",
+        "n",
+        "wmean_residual",
+        "MAE",
+        "RMSE",
+        "MedAE",
+        "R2",
+        "wMAE",
+        "wRMSE",
+        "wR2",
+        "wMedAE"
+      ],
+      "source": "paper_tables/T5_subgroups.csv"
+    },
+    {
+      "name": "T6_group_importance",
+      "file": "research-data/tables/T6_group_importance.json",
+      "rows": 5,
+      "columns": [
+        "group",
+        "n_cols",
+        "importance",
+        "sd",
+        "base",
+        "metric"
+      ],
+      "source": "paper_tables/T6_group_importance.csv"
+    },
+    {
+      "name": "T7_missing_data",
+      "file": "research-data/tables/T7_missing_data.json",
+      "rows": 8,
+      "columns": [
+        "spec",
+        "n_val",
+        "val_wRMSE",
+        "val_wR2"
+      ],
+      "source": "paper_tables/T7_missing_data.csv"
+    },
+    {
+      "name": "T8_feature_engineering",
+      "file": "research-data/tables/T8_feature_engineering.json",
+      "rows": 6,
+      "columns": [
+        "family",
+        "features",
+        "val_wRMSE",
+        "delta_vs_base",
+        "delta_lo",
+        "delta_hi"
+      ],
+      "source": "paper_tables/T8_feature_engineering.csv"
+    }
+  ],
+  "figures": [
+    {
+      "name": "target_weight_hist",
+      "file": "research-figures/experiments/A00_audits_validation/AUD03/target_weight_hist.png",
+      "source": "experiments/A00_audits_validation/AUD03/target_weight_hist.png"
+    },
+    {
+      "name": "drop_group_delta",
+      "file": "research-figures/experiments/E05_feature_ablation/E05a/drop_group_delta.png",
+      "source": "experiments/E05_feature_ablation/E05a/drop_group_delta.png"
+    },
+    {
+      "name": "pdp_top_numeric",
+      "file": "research-figures/experiments/E09_explainability/E09a/pdp_top_numeric.png",
+      "source": "experiments/E09_explainability/E09a/pdp_top_numeric.png"
+    },
+    {
+      "name": "ale_ice_top_numeric",
+      "file": "research-figures/experiments/E09_explainability/E09b/ale_ice_top_numeric.png",
+      "source": "experiments/E09_explainability/E09b/ale_ice_top_numeric.png"
+    },
+    {
+      "name": "learning_curve",
+      "file": "research-figures/experiments/E12_additional_experiments/E12a/learning_curve.png",
+      "source": "experiments/E12_additional_experiments/E12a/learning_curve.png"
+    },
+    {
+      "name": "residual_diagnostics",
+      "file": "research-figures/experiments/E12_additional_experiments/E12c/residual_diagnostics.png",
+      "source": "experiments/E12_additional_experiments/E12c/residual_diagnostics.png"
+    },
+    {
+      "name": "E21_absolute_error_histogram",
+      "file": "research-figures/experiments/E21_residual_analysis/E21_absolute_error_histogram.png",
+      "source": "experiments/E21_residual_analysis/E21_absolute_error_histogram.png"
+    },
+    {
+      "name": "E21_residual_histogram",
+      "file": "research-figures/experiments/E21_residual_analysis/E21_residual_histogram.png",
+      "source": "experiments/E21_residual_analysis/E21_residual_histogram.png"
+    },
+    {
+      "name": "E21_rmse_by_target_decile",
+      "file": "research-figures/experiments/E21_residual_analysis/E21_rmse_by_target_decile.png",
+      "source": "experiments/E21_residual_analysis/E21_rmse_by_target_decile.png"
+    },
+    {
+      "name": "E22_extreme_observed_predicted",
+      "file": "research-figures/experiments/E22_extreme_error_profiles/E22_extreme_observed_predicted.png",
+      "source": "experiments/E22_extreme_error_profiles/E22_extreme_observed_predicted.png"
+    },
+    {
+      "name": "E22_extreme_vs_rest_error_distribution",
+      "file": "research-figures/experiments/E22_extreme_error_profiles/E22_extreme_vs_rest_error_distribution.png",
+      "source": "experiments/E22_extreme_error_profiles/E22_extreme_vs_rest_error_distribution.png"
+    },
+    {
+      "name": "E23_target_vs_absolute_error",
+      "file": "research-figures/experiments/E23_extreme_observation_audit/E23_target_vs_absolute_error.png",
+      "source": "experiments/E23_extreme_observation_audit/E23_target_vs_absolute_error.png"
+    },
+    {
+      "name": "E23_weight_vs_absolute_error",
+      "file": "research-figures/experiments/E23_extreme_observation_audit/E23_weight_vs_absolute_error.png",
+      "source": "experiments/E23_extreme_observation_audit/E23_weight_vs_absolute_error.png"
+    },
+    {
+      "name": "AUD03_target_weight_hist",
+      "file": "research-figures/figures/AUD03_target_weight_hist.png",
+      "source": "figures/AUD03_target_weight_hist.png"
+    },
+    {
+      "name": "E05a_drop_group_delta",
+      "file": "research-figures/figures/E05a_drop_group_delta.png",
+      "source": "figures/E05a_drop_group_delta.png"
+    },
+    {
+      "name": "E09a_pdp_top_numeric",
+      "file": "research-figures/figures/E09a_pdp_top_numeric.png",
+      "source": "figures/E09a_pdp_top_numeric.png"
+    },
+    {
+      "name": "E09b_ale_ice_top_numeric",
+      "file": "research-figures/figures/E09b_ale_ice_top_numeric.png",
+      "source": "figures/E09b_ale_ice_top_numeric.png"
+    },
+    {
+      "name": "E12a_learning_curve",
+      "file": "research-figures/figures/E12a_learning_curve.png",
+      "source": "figures/E12a_learning_curve.png"
+    },
+    {
+      "name": "E12c_residual_diagnostics",
+      "file": "research-figures/figures/E12c_residual_diagnostics.png",
+      "source": "figures/E12c_residual_diagnostics.png"
+    },
+    {
+      "name": "F1_model_comparison",
+      "file": "research-figures/figures/F1_model_comparison.png",
+      "source": "figures/F1_model_comparison.png"
+    }
+  ],
+  "completed_experiments": [
+    {
+      "id": "AUD01",
+      "file": "research-data/experiments/AUD01.json",
+      "tables": 0,
+      "evidence_class": "audit"
+    },
+    {
+      "id": "AUD02",
+      "file": "research-data/experiments/AUD02.json",
+      "tables": 0,
+      "evidence_class": "audit"
+    },
+    {
+      "id": "AUD03",
+      "file": "research-data/experiments/AUD03.json",
+      "tables": 0,
+      "evidence_class": "audit"
+    },
+    {
+      "id": "AUD04",
+      "file": "research-data/experiments/AUD04.json",
+      "tables": 0,
+      "evidence_class": "audit"
+    },
+    {
+      "id": "ENV00",
+      "file": "research-data/experiments/ENV00.json",
+      "tables": 0,
+      "evidence_class": "audit"
+    },
+    {
+      "id": "SMK02",
+      "file": "research-data/experiments/SMK02.json",
+      "tables": 2,
+      "evidence_class": "synthetic_validation"
+    },
+    {
+      "id": "SMK02i",
+      "file": "research-data/experiments/SMK02i.json",
+      "tables": 0,
+      "evidence_class": "synthetic_validation"
+    },
+    {
+      "id": "E01a",
+      "file": "research-data/experiments/E01a.json",
+      "tables": 0,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E01b",
+      "file": "research-data/experiments/E01b.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E02a",
+      "file": "research-data/experiments/E02a.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E04a",
+      "file": "research-data/experiments/E04a.json",
+      "tables": 2,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E05a",
+      "file": "research-data/experiments/E05a.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E05b",
+      "file": "research-data/experiments/E05b.json",
+      "tables": 3,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E06a",
+      "file": "research-data/experiments/E06a.json",
+      "tables": 0,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E07a",
+      "file": "research-data/experiments/E07a.json",
+      "tables": 0,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E07b",
+      "file": "research-data/experiments/E07b.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E08a",
+      "file": "research-data/experiments/E08a.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E09a",
+      "file": "research-data/experiments/E09a.json",
+      "tables": 2,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E09b",
+      "file": "research-data/experiments/E09b.json",
+      "tables": 3,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E10a",
+      "file": "research-data/experiments/E10a.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E10b",
+      "file": "research-data/experiments/E10b.json",
+      "tables": 2,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E12a",
+      "file": "research-data/experiments/E12a.json",
+      "tables": 0,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E12c",
+      "file": "research-data/experiments/E12c.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E13a",
+      "file": "research-data/experiments/E13a.json",
+      "tables": 2,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E14a",
+      "file": "research-data/experiments/E14a.json",
+      "tables": 2,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E15a",
+      "file": "research-data/experiments/E15a.json",
+      "tables": 2,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E16a",
+      "file": "research-data/experiments/E16a.json",
+      "tables": 3,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E17a",
+      "file": "research-data/experiments/E17a.json",
+      "tables": 3,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E18a",
+      "file": "research-data/experiments/E18a.json",
+      "tables": 0,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E19_algorithm_benchmark",
+      "file": "research-data/experiments/E19_algorithm_benchmark.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E20_spline_benchmark",
+      "file": "research-data/experiments/E20_spline_benchmark.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E21_residual_analysis",
+      "file": "research-data/experiments/E21_residual_analysis.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E22_extreme_error_profiles",
+      "file": "research-data/experiments/E22_extreme_error_profiles.json",
+      "tables": 3,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "E23_extreme_observation_audit",
+      "file": "research-data/experiments/E23_extreme_observation_audit.json",
+      "tables": 1,
+      "evidence_class": "real_asuse_experiment"
+    },
+    {
+      "id": "FIN00",
+      "file": "research-data/experiments/FIN00.json",
+      "tables": 0,
+      "evidence_class": "final_test_record"
+    },
+    {
+      "id": "FIN01",
+      "file": "research-data/experiments/FIN01.json",
+      "tables": 0,
+      "evidence_class": "final_test_record"
+    }
+  ],
+  "documents": [
+    {
+      "name": "PROJECT_STATUS.md",
+      "file": "research-data/documents/PROJECT_STATUS.md"
+    },
+    {
+      "name": "EXPERIMENT_ROADMAP.md",
+      "file": "research-data/documents/EXPERIMENT_ROADMAP.md"
+    },
+    {
+      "name": "RESEARCH_LIMITATIONS.md",
+      "file": "research-data/documents/RESEARCH_LIMITATIONS.md"
+    },
+    {
+      "name": "FINAL_MODEL_SELECTION.md",
+      "file": "research-data/documents/FINAL_MODEL_SELECTION.md"
+    },
+    {
+      "name": "RESEARCH_REPORT_DRAFT.md",
+      "file": "research-data/documents/RESEARCH_REPORT_DRAFT.md"
+    }
+  ],
+  "registry": "research-data/experiment_registry.json",
+  "variable_audit": "research-data/variable_mapping_register.json",
+  "model_files": [
+    "research-data/model/frozen_config.json",
+    "research-data/model/test_results.json",
+    "research-data/model/TEST_USED.json"
+  ]
+}

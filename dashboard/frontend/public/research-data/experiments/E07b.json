@@ -1,0 +1,56 @@
+{
+  "id": "E07b",
+  "path": "experiments/E07_hyperparameter_tuning/E07b",
+  "completed": true,
+  "config": {
+    "experiment_id": "E07b",
+    "name": "Repeated grouped CV and stability",
+    "question": "How stable are estimates across CV repeats, model seeds and alternative PSU splits?",
+    "stage": "E07b",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T09:01:49+00:00",
+    "model": "reference",
+    "validation": "3x5 grouped CV; 5 seeds; 3 dev re-splits",
+    "hypothesis": "Validation error varies little across seeds/splits relative to between-model differences.",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E07b: Repeated grouped CV and stability\n\n**Question.** How stable are estimates across CV repeats, model seeds and alternative PSU splits?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** {\"cv_wRMSE_mean\": 0.6917243823117765, \"cv_wRMSE_sd\": 0.04888100452915336, \"seed_wRMSE_range\": [0.6425391095541948, 0.6454510178791122], \"resplit_wRMSE_range\": [0.6399692689848183, 0.6606040861303686]}\n\n**Observation (code-level, not a substantive finding):** Spread across repeats/seeds/re-splits gives the noise floor for model comparisons.\n\n**Limitations:** Subsampled PSUs; re-splits reuse development PSUs (overlapping), so they are not independent replicates. Seed variation only affects stochastic models.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "resplit_stability",
+      "file": "research-data/experiments/E07b/resplit_stability.json",
+      "rows": 3,
+      "columns": [
+        "family",
+        "weighted_fit",
+        "weights_applied",
+        "n_train_used",
+        "n_val",
+        "fit_seconds",
+        "train_MAE",
+        "train_RMSE",
+        "train_MedAE",
+        "train_R2",
+        "train_wMAE",
+        "train_wRMSE",
+        "train_wR2",
+        "train_wMedAE",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE",
+        "gap_RMSE_val_minus_train",
+        "split_seed"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

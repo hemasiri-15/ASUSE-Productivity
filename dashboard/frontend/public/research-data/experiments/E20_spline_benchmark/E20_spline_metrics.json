@@ -1,0 +1,30 @@
+[
+  {
+    "family": "spline",
+    "weighted_fit": true,
+    "weights_applied": true,
+    "n_train_used": 112356,
+    "n_val": 37635,
+    "fit_seconds": 27.6,
+    "train_MAE": 0.4567942389,
+    "train_RMSE": 0.7069455114,
+    "train_MedAE": 0.3517371972,
+    "train_R2": 0.4724819203,
+    "train_wMAE": 0.4477349299,
+    "train_wRMSE": 0.6651919721,
+    "train_wR2": 0.560972616,
+    "train_wMedAE": 0.3473495096,
+    "val_MAE": 0.4588615136,
+    "val_RMSE": 0.7546062344,
+    "val_MedAE": 0.3449694755,
+    "val_R2": 0.4180993581,
+    "val_wMAE": 0.4576869989,
+    "val_wRMSE": 0.7057035518,
+    "val_wR2": 0.4762492069,
+    "val_wMedAE": 0.3439176414,
+    "gap_RMSE_val_minus_train": 0.047660723,
+    "model": "Spline Ridge",
+    "alpha": 10.0,
+    "elapsed_total_seconds": 30.06
+  }
+]

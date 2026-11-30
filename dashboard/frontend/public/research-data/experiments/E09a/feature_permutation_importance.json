@@ -1,0 +1,330 @@
+[
+  {
+    "group": "hours_per_day_218",
+    "n_cols": 1,
+    "importance": 0.0803897578,
+    "sd": 0.0002345458,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "nss_region",
+    "n_cols": 1,
+    "importance": 0.0740658487,
+    "sd": 9.32841e-05,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "asinh_inventory",
+    "n_cols": 1,
+    "importance": 0.0703636655,
+    "sd": 0.0005849587,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "nic2",
+    "n_cols": 1,
+    "importance": 0.0664716728,
+    "sd": 0.0004248652,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "female_worker_share",
+    "n_cols": 1,
+    "importance": 0.0538046988,
+    "sd": 0.001305704,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "asinh_assets_owned",
+    "n_cols": 1,
+    "importance": 0.0300976299,
+    "sd": 0.0011383038,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "asinh_land",
+    "n_cols": 1,
+    "importance": 0.0223116076,
+    "sd": 0.0004581895,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "part_time_share",
+    "n_cols": 1,
+    "importance": 0.0170546797,
+    "sd": 8.544e-07,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "location_212",
+    "n_cols": 1,
+    "importance": 0.0151621629,
+    "sd": 0.0004494145,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "rural_urban",
+    "n_cols": 1,
+    "importance": 0.0075566074,
+    "sd": 0.0005158162,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "ict_use_count",
+    "n_cols": 1,
+    "importance": 0.0068378682,
+    "sd": 0.0006194575,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "ownership_204",
+    "n_cols": 1,
+    "importance": 0.0057444809,
+    "sd": 0.0002830407,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "education_205",
+    "n_cols": 1,
+    "importance": 0.0050987512,
+    "sd": 0.0005369798,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "registered",
+    "n_cols": 1,
+    "importance": 0.0048104456,
+    "sd": 0.0001765924,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "asinh_interest",
+    "n_cols": 1,
+    "importance": 0.0032076162,
+    "sd": 6.3916e-05,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "bank_account_211",
+    "n_cols": 1,
+    "importance": 0.0026657849,
+    "sd": 0.0002385285,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "years_operation_214",
+    "n_cols": 1,
+    "importance": 0.0023594705,
+    "sd": 5.56731e-05,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "months_operated_217",
+    "n_cols": 1,
+    "importance": 0.0023276613,
+    "sd": 0.0002466214,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "est_type",
+    "n_cols": 1,
+    "importance": 0.0020056842,
+    "sd": 0.0005114693,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "social_group_207",
+    "n_cols": 1,
+    "importance": 0.0012541795,
+    "sd": 0.0002470551,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "asinh_loans",
+    "n_cols": 1,
+    "importance": 0.0008065566,
+    "sd": 3.63764e-05,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_252",
+    "n_cols": 1,
+    "importance": 0.0002568225,
+    "sd": 4.2507e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "tech_course",
+    "n_cols": 1,
+    "importance": 0.0002190041,
+    "sd": 0.0001241974,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_256",
+    "n_cols": 1,
+    "importance": 0.0002024299,
+    "sd": 4.6232e-05,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "uses_computer",
+    "n_cols": 1,
+    "importance": 0.0001847887,
+    "sd": 8.759e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "nature_operation_216",
+    "n_cols": 1,
+    "importance": 0.0001770854,
+    "sd": 1.14998e-05,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_260",
+    "n_cols": 1,
+    "importance": 2.39894e-05,
+    "sd": 2.3242e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "franchisee",
+    "n_cols": 1,
+    "importance": 9.2875e-06,
+    "sd": 6.8498e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_264",
+    "n_cols": 1,
+    "importance": 5.1412e-06,
+    "sd": 1.42051e-05,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_259",
+    "n_cols": 1,
+    "importance": 3.9949e-06,
+    "sd": 3.0303e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_263",
+    "n_cols": 1,
+    "importance": 0.0,
+    "sd": 0.0,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_253",
+    "n_cols": 1,
+    "importance": 0.0,
+    "sd": 0.0,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_254",
+    "n_cols": 1,
+    "importance": 0.0,
+    "sd": 0.0,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_261",
+    "n_cols": 1,
+    "importance": 0.0,
+    "sd": 0.0,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_262",
+    "n_cols": 1,
+    "importance": 0.0,
+    "sd": 0.0,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_255",
+    "n_cols": 1,
+    "importance": 0.0,
+    "sd": 0.0,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_257",
+    "n_cols": 1,
+    "importance": 0.0,
+    "sd": 0.0,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_251",
+    "n_cols": 1,
+    "importance": -2.1886e-06,
+    "sd": 9.4058e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "act_258",
+    "n_cols": 1,
+    "importance": -1.26708e-05,
+    "sd": 9.933e-07,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "uses_internet",
+    "n_cols": 1,
+    "importance": -2.20169e-05,
+    "sd": 3.892e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "broad_activity",
+    "n_cols": 1,
+    "importance": -6.95356e-05,
+    "sd": 6.765e-06,
+    "base": 0.6398955568,
+    "metric": "wRMSE"
+  }
+]

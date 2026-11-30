@@ -1,0 +1,50 @@
+{
+  "id": "E09a",
+  "path": "experiments/E09_explainability/E09a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E09a",
+    "name": "Explainability",
+    "question": "Which features/groups drive predictions (not causal)?",
+    "stage": "14",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T11:52:09+00:00",
+    "model": "reference",
+    "validation": "permutation on validation",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E09a: Explainability\n\n**Question.** Which features/groups drive predictions (not causal)?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** top groups: establishment, capital, workforce\n\n**Observation (code-level, not a substantive finding):** Importance = increase in validation wRMSE when a group is shuffled. Descriptive only.\n\n**Limitations:** Permutation importance is biased for correlated features; PDP assumes feature independence; no causal reading. SHAP/ALE not run (E12b PENDING).\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "feature_permutation_importance",
+      "file": "research-data/experiments/E09a/feature_permutation_importance.json",
+      "rows": 41,
+      "columns": [
+        "group",
+        "n_cols",
+        "importance",
+        "sd",
+        "base",
+        "metric"
+      ]
+    },
+    {
+      "name": "group_permutation_importance",
+      "file": "research-data/experiments/E09a/group_permutation_importance.json",
+      "rows": 5,
+      "columns": [
+        "group",
+        "n_cols",
+        "importance",
+        "sd",
+        "base",
+        "metric"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

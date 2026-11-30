@@ -1,0 +1,23 @@
+{
+  "id": "E07a",
+  "path": "experiments/E07_hyperparameter_tuning/E07a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E07a",
+    "name": "Grouped CV tuning",
+    "question": "Best hyper-parameters under PSU-grouped CV?",
+    "stage": "08",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T08:17:37+00:00",
+    "model": "ridge, lasso, hgb",
+    "validation": "5-fold PSU-grouped CV on training rows; n_iter=8",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E07a: Grouped CV tuning\n\n**Question.** Best hyper-parameters under PSU-grouped CV?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** CV winner=hgb cv wRMSE=0.6913; its val wRMSE=0.6399\n\n**Observation (code-level, not a substantive finding):** Selection by training-fold CV only; validation reported afterwards.\n\n**Limitations:** Small random search; tuning on a PSU subsample of training rows; no nested CV.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [],
+  "evidence_class": "real_asuse_experiment"
+}

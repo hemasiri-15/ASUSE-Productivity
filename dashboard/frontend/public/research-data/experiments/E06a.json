@@ -1,0 +1,23 @@
+{
+  "id": "E06a",
+  "path": "experiments/E06_interactions/E06a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E06a",
+    "name": "Interaction depth",
+    "question": "Do interactions add predictive value?",
+    "stage": "11",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T10:30:42+00:00",
+    "model": "hgb depth 1/2/3/None",
+    "validation": "train -> val",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E06a: Interaction depth\n\n**Question.** Do interactions add predictive value?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** depth 1: val wRMSE=0.7019; depth 2: val wRMSE=0.6723; depth 3: val wRMSE=0.6552; depth None: val wRMSE=0.6436\n\n**Observation (code-level, not a substantive finding):** Gain from depth>1 indicates interaction/nonlinear structure beyond additive effects.\n\n**Limitations:** Depth-1 HGB is additive but still nonlinear per feature; not a pure linear benchmark.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [],
+  "evidence_class": "real_asuse_experiment"
+}

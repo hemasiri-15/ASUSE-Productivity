@@ -1,0 +1,60 @@
+{
+  "id": "E10a",
+  "path": "experiments/E10_sensitivity/E10a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E10a",
+    "name": "Sensitivity analyses",
+    "question": "Are findings robust to design choices?",
+    "stage": "15",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T12:30:40+00:00",
+    "model": "reference",
+    "validation": "train -> val; paired PSU bootstrap vs baseline",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E10a: Sensitivity analyses\n\n**Question.** Are findings robust to design choices?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** unweighted fit:-0.0060; fit weights trimmed at p99 (:-0.0012; drop ICT group:+0.0010; drop unverified-mapping vari:+0.0166; ADD denominator-coupled (log:-0.0075\n\n**Observation (code-level, not a substantive finding):** All variants are labelled sensitivity; the coupled-variable variant shares the target's denominator and is not a valid primary specification.\n\n**Limitations:** Trimming/unweighted fits are diagnostics, not recommended alternatives. Evaluation weights are never trimmed.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "sensitivity_results",
+      "file": "research-data/experiments/E10a/sensitivity_results.json",
+      "rows": 6,
+      "columns": [
+        "variant",
+        "label",
+        "n_features",
+        "family",
+        "weighted_fit",
+        "weights_applied",
+        "n_train_used",
+        "n_val",
+        "fit_seconds",
+        "train_MAE",
+        "train_RMSE",
+        "train_MedAE",
+        "train_R2",
+        "train_wMAE",
+        "train_wRMSE",
+        "train_wR2",
+        "train_wMedAE",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE",
+        "gap_RMSE_val_minus_train",
+        "delta_lo",
+        "delta_hi",
+        "delta_vs_baseline"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

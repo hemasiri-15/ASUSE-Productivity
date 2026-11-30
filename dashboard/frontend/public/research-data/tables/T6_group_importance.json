@@ -1,0 +1,42 @@
+[
+  {
+    "group": "establishment",
+    "n_cols": 30,
+    "importance": 0.2724,
+    "sd": 0.0008,
+    "base": 0.6399,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "capital",
+    "n_cols": 3,
+    "importance": 0.1414,
+    "sd": 0.0012,
+    "base": 0.6399,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "workforce",
+    "n_cols": 2,
+    "importance": 0.0742,
+    "sd": 0.0011,
+    "base": 0.6399,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "finance",
+    "n_cols": 3,
+    "importance": 0.0089,
+    "sd": 0.0002,
+    "base": 0.6399,
+    "metric": "wRMSE"
+  },
+  {
+    "group": "ict",
+    "n_cols": 3,
+    "importance": 0.0068,
+    "sd": 0.0004,
+    "base": 0.6399,
+    "metric": "wRMSE"
+  }
+]

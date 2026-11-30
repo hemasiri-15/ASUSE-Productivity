@@ -1,0 +1,23 @@
+[
+  {
+    "sector": "manufacturing",
+    "n_val": 12435,
+    "sector_specific_wRMSE": 0.5926168742,
+    "pooled_wRMSE": 0.5875584772,
+    "delta": 0.005058397
+  },
+  {
+    "sector": "other_services",
+    "n_val": 22578,
+    "sector_specific_wRMSE": 0.5928921267,
+    "pooled_wRMSE": 0.5905790191,
+    "delta": 0.0023131076
+  },
+  {
+    "sector": "trade",
+    "n_val": 9917,
+    "sector_specific_wRMSE": 0.8261179284,
+    "pooled_wRMSE": 0.8199049962,
+    "delta": 0.0062129322
+  }
+]

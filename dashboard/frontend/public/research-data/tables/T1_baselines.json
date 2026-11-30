@@ -1,0 +1,98 @@
+[
+  {
+    "baseline": "train unweighted mean",
+    "note": null,
+    "val_MAE": 0.6829,
+    "val_RMSE": 0.9529,
+    "val_MedAE": 0.5529,
+    "val_R2": 0.0,
+    "val_wMAE": 0.7235,
+    "val_wRMSE": 0.9927,
+    "val_wR2": -0.016,
+    "val_wMedAE": 0.5885
+  },
+  {
+    "baseline": "train weighted mean",
+    "note": null,
+    "val_MAE": 0.7113,
+    "val_RMSE": 0.9623,
+    "val_MedAE": 0.6027,
+    "val_R2": -0.0198,
+    "val_wMAE": 0.7343,
+    "val_wRMSE": 0.9849,
+    "val_wR2": -0.0001,
+    "val_wMedAE": 0.6172
+  },
+  {
+    "baseline": "weighted group mean: rural_urban",
+    "note": "unseen groups -> overall weighted mean",
+    "val_MAE": 0.7168,
+    "val_RMSE": 0.9654,
+    "val_MedAE": 0.6091,
+    "val_R2": -0.0263,
+    "val_wMAE": 0.7169,
+    "val_wRMSE": 0.9648,
+    "val_wR2": 0.0404,
+    "val_wMedAE": 0.5989
+  },
+  {
+    "baseline": "weighted group mean: broad_activity",
+    "note": "unseen groups -> overall weighted mean",
+    "val_MAE": 0.7009,
+    "val_RMSE": 0.9594,
+    "val_MedAE": 0.578,
+    "val_R2": -0.0136,
+    "val_wMAE": 0.6948,
+    "val_wRMSE": 0.9484,
+    "val_wR2": 0.0727,
+    "val_wMedAE": 0.5691
+  },
+  {
+    "baseline": "weighted group mean: broad_activityxrural_urban",
+    "note": "unseen groups -> overall weighted mean",
+    "val_MAE": 0.7008,
+    "val_RMSE": 0.9572,
+    "val_MedAE": 0.5778,
+    "val_R2": -0.009,
+    "val_wMAE": 0.6761,
+    "val_wRMSE": 0.9276,
+    "val_wR2": 0.1129,
+    "val_wMedAE": 0.5485
+  },
+  {
+    "baseline": "weighted group mean: nic2",
+    "note": "unseen groups -> overall weighted mean",
+    "val_MAE": 0.6208,
+    "val_RMSE": 0.888,
+    "val_MedAE": 0.4831,
+    "val_R2": 0.1317,
+    "val_wMAE": 0.623,
+    "val_wRMSE": 0.8818,
+    "val_wR2": 0.1983,
+    "val_wMedAE": 0.4833
+  },
+  {
+    "baseline": "weighted group mean: nss_region",
+    "note": "unseen groups -> overall weighted mean",
+    "val_MAE": 0.677,
+    "val_RMSE": 0.9319,
+    "val_MedAE": 0.5603,
+    "val_R2": 0.0436,
+    "val_wMAE": 0.7052,
+    "val_wRMSE": 0.955,
+    "val_wR2": 0.0597,
+    "val_wMedAE": 0.5834
+  },
+  {
+    "baseline": "ridge on rural_urban + broad_activity",
+    "note": null,
+    "val_MAE": 0.7057,
+    "val_RMSE": 0.9592,
+    "val_MedAE": 0.5873,
+    "val_R2": -0.0131,
+    "val_wMAE": 0.6826,
+    "val_wRMSE": 0.932,
+    "val_wR2": 0.1044,
+    "val_wMedAE": 0.5607
+  }
+]

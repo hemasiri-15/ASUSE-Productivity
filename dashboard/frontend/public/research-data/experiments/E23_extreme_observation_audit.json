@@ -1,0 +1,22 @@
+{
+  "id": "E23_extreme_observation_audit",
+  "path": "experiments/E23_extreme_observation_audit",
+  "completed": true,
+  "config": null,
+  "metrics": null,
+  "interpretation": null,
+  "aggregate_tables": [
+    {
+      "name": "E23_missingness_comparison",
+      "file": "research-data/experiments/E23_extreme_observation_audit/E23_missingness_comparison.json",
+      "rows": 26,
+      "columns": [
+        "feature",
+        "extreme_missing_rate",
+        "rest_missing_rate",
+        "missing_rate_difference"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

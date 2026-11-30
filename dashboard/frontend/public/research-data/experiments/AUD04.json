@@ -1,0 +1,23 @@
+{
+  "id": "AUD04",
+  "path": "experiments/A00_audits_validation/AUD04",
+  "completed": true,
+  "config": {
+    "experiment_id": "AUD04",
+    "name": "PSU-grouped split",
+    "question": "Partition PSUs",
+    "stage": "04",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T07:36:19+00:00",
+    "model": "none",
+    "validation": "PSU-grouped 60/20/20, seed 42",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# AUD04: PSU-grouped split\n\n**Question.** Partition PSUs\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** no PSU overlap train/val\n\n**Observation (code-level, not a substantive finding):** Split created; train/val comparable on target mean and urban share (see report).\n\n**Limitations:** Not stratified by region/sector; simple random PSU assignment.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [],
+  "evidence_class": "audit"
+}

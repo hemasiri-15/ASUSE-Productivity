@@ -1,0 +1,50 @@
+[
+  {
+    "spec": "ridge: median + indicators",
+    "n_val": 100500,
+    "val_wRMSE": 0.7049,
+    "val_wR2": 0.4877
+  },
+  {
+    "spec": "ridge: median, NO indicators",
+    "n_val": 100500,
+    "val_wRMSE": 0.7105,
+    "val_wR2": 0.4795
+  },
+  {
+    "spec": "ridge: ICT dropped",
+    "n_val": 100500,
+    "val_wRMSE": 0.7058,
+    "val_wR2": 0.4865
+  },
+  {
+    "spec": "hgb: native NaN",
+    "n_val": 100500,
+    "val_wRMSE": 0.6436,
+    "val_wR2": 0.5729
+  },
+  {
+    "spec": "hgb: ICT dropped",
+    "n_val": 100500,
+    "val_wRMSE": 0.6442,
+    "val_wR2": 0.5722
+  },
+  {
+    "spec": "COMPLETE-CASE (ICT observed): ridge with ICT",
+    "n_val": 32525,
+    "val_wRMSE": 0.7466,
+    "val_wR2": 0.2868
+  },
+  {
+    "spec": "COMPLETE-CASE (ICT observed): ridge without ICT",
+    "n_val": 32525,
+    "val_wRMSE": 0.7471,
+    "val_wR2": 0.2859
+  },
+  {
+    "spec": "ridge: ICT-missingness indicator ONLY (is missingness informative?)",
+    "n_val": 100500,
+    "val_wRMSE": 0.9849,
+    "val_wR2": -0.0001
+  }
+]

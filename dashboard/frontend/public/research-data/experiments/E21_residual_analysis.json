@@ -1,0 +1,20 @@
+{
+  "id": "E21_residual_analysis",
+  "path": "experiments/E21_residual_analysis",
+  "completed": true,
+  "config": null,
+  "metrics": null,
+  "interpretation": null,
+  "aggregate_tables": [
+    {
+      "name": "E21_overall_metrics",
+      "file": "research-data/experiments/E21_residual_analysis/E21_overall_metrics.json",
+      "rows": 6,
+      "columns": [
+        "Unnamed: 0",
+        "value"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

@@ -1,0 +1,16 @@
+{
+  "data_raw_shape": [
+    4010,
+    17
+  ],
+  "data_clean_shape": [
+    4000,
+    17
+  ],
+  "duplicates_removed": 8,
+  "conflicting_rows_quarantined": 2,
+  "model_provenance": "synthetic-only",
+  "test_rows_used": false,
+  "model_reload_inference": "PASS",
+  "note": "This package is a synthetic pipeline demonstration, not ASUSE empirical evidence."
+}

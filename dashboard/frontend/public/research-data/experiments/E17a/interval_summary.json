@@ -1,0 +1,32 @@
+[
+  {
+    "method": "HGB quantile (uncalibrated)",
+    "nominal": 0.9,
+    "coverage": 0.8716693531,
+    "mean_width": 1.5712544755,
+    "w_coverage": 0.8609778305,
+    "w_mean_width": 1.5704336272,
+    "pinball_lo": 0.0699230534,
+    "pinball_hi": 0.0544609487
+  },
+  {
+    "method": "split conformal (abs residual)",
+    "nominal": 0.9,
+    "coverage": 0.9005034525,
+    "mean_width": 1.7108512467,
+    "w_coverage": 0.8977206333,
+    "w_mean_width": 1.7108512467,
+    "pinball_lo": 0.0699230534,
+    "pinball_hi": 0.0544609487
+  },
+  {
+    "method": "CQR",
+    "nominal": 0.9,
+    "coverage": 0.9017770083,
+    "mean_width": 1.7081703653,
+    "w_coverage": 0.898533009,
+    "w_mean_width": 1.707349517,
+    "pinball_lo": 0.0699230534,
+    "pinball_hi": 0.0544609487
+  }
+]

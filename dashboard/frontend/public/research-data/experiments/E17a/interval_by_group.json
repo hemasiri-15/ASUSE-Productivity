@@ -1,0 +1,152 @@
+[
+  {
+    "method": "HGB quantile (uncalibrated)",
+    "dimension": "rural_urban",
+    "level": "rural",
+    "n": 27232,
+    "coverage": 0.8686471798,
+    "mean_width": 1.5539173846,
+    "w_coverage": 0.8529127087,
+    "w_mean_width": 1.546402052
+  },
+  {
+    "method": "HGB quantile (uncalibrated)",
+    "dimension": "rural_urban",
+    "level": "urban",
+    "n": 23021,
+    "coverage": 0.8752443421,
+    "mean_width": 1.5917628661,
+    "w_coverage": 0.8696831543,
+    "w_mean_width": 1.5963728065
+  },
+  {
+    "method": "HGB quantile (uncalibrated)",
+    "dimension": "broad_activity",
+    "level": "manufacturing",
+    "n": 14016,
+    "coverage": 0.866152968,
+    "mean_width": 1.5367698803,
+    "w_coverage": 0.8510132069,
+    "w_mean_width": 1.5374041203
+  },
+  {
+    "method": "HGB quantile (uncalibrated)",
+    "dimension": "broad_activity",
+    "level": "other_services",
+    "n": 25127,
+    "coverage": 0.8790544036,
+    "mean_width": 1.5832229077,
+    "w_coverage": 0.8777343688,
+    "w_mean_width": 1.5890603546
+  },
+  {
+    "method": "HGB quantile (uncalibrated)",
+    "dimension": "broad_activity",
+    "level": "trade",
+    "n": 11110,
+    "coverage": 0.8619261926,
+    "mean_width": 1.5876905952,
+    "w_coverage": 0.847398461,
+    "w_mean_width": 1.5768075374
+  },
+  {
+    "method": "split conformal (abs residual)",
+    "dimension": "rural_urban",
+    "level": "rural",
+    "n": 27232,
+    "coverage": 0.901953584,
+    "mean_width": 1.7108512467,
+    "w_coverage": 0.8971088361,
+    "w_mean_width": 1.7108512467
+  },
+  {
+    "method": "split conformal (abs residual)",
+    "dimension": "rural_urban",
+    "level": "urban",
+    "n": 23021,
+    "coverage": 0.8987880631,
+    "mean_width": 1.7108512467,
+    "w_coverage": 0.8983809943,
+    "w_mean_width": 1.7108512467
+  },
+  {
+    "method": "split conformal (abs residual)",
+    "dimension": "broad_activity",
+    "level": "manufacturing",
+    "n": 14016,
+    "coverage": 0.9026113014,
+    "mean_width": 1.7108512467,
+    "w_coverage": 0.8937917879,
+    "w_mean_width": 1.7108512467
+  },
+  {
+    "method": "split conformal (abs residual)",
+    "dimension": "broad_activity",
+    "level": "other_services",
+    "n": 25127,
+    "coverage": 0.9039280455,
+    "mean_width": 1.7108512467,
+    "w_coverage": 0.901594867,
+    "w_mean_width": 1.7108512467
+  },
+  {
+    "method": "split conformal (abs residual)",
+    "dimension": "broad_activity",
+    "level": "trade",
+    "n": 11110,
+    "coverage": 0.8900990099,
+    "mean_width": 1.7108512467,
+    "w_coverage": 0.8961701197,
+    "w_mean_width": 1.7108512467
+  },
+  {
+    "method": "CQR",
+    "dimension": "rural_urban",
+    "level": "rural",
+    "n": 27232,
+    "coverage": 0.8993830787,
+    "mean_width": 1.6908332743,
+    "w_coverage": 0.8942474624,
+    "w_mean_width": 1.6833179418
+  },
+  {
+    "method": "CQR",
+    "dimension": "rural_urban",
+    "level": "urban",
+    "n": 23021,
+    "coverage": 0.9046088354,
+    "mean_width": 1.7286787559,
+    "w_coverage": 0.9031587384,
+    "w_mean_width": 1.7332886963
+  },
+  {
+    "method": "CQR",
+    "dimension": "broad_activity",
+    "level": "manufacturing",
+    "n": 14016,
+    "coverage": 0.8988299087,
+    "mean_width": 1.6736857701,
+    "w_coverage": 0.895548741,
+    "w_mean_width": 1.6743200101
+  },
+  {
+    "method": "CQR",
+    "dimension": "broad_activity",
+    "level": "other_services",
+    "n": 25127,
+    "coverage": 0.9080670195,
+    "mean_width": 1.7201387975,
+    "w_coverage": 0.9066237045,
+    "w_mean_width": 1.7259762444
+  },
+  {
+    "method": "CQR",
+    "dimension": "broad_activity",
+    "level": "trade",
+    "n": 11110,
+    "coverage": 0.8912691269,
+    "mean_width": 1.724606485,
+    "w_coverage": 0.8901896102,
+    "w_mean_width": 1.7137234272
+  }
+]

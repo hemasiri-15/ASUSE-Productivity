@@ -1,0 +1,22 @@
+{
+  "id": "AUD02",
+  "path": "experiments/A00_audits_validation/AUD02",
+  "completed": true,
+  "config": {
+    "experiment_id": "AUD02",
+    "name": "Variable mapping register",
+    "question": "Which mappings are verified?",
+    "stage": "02",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T07:33:45+00:00",
+    "model": "none",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# AUD02: Variable mapping register\n\n**Question.** Which mappings are verified?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** n/a\n\n**Observation (code-level, not a substantive finding):** Register created. Ownership, proprietor gender, inventory, ICT mappings are flagged UNVERIFIED.\n\n**Limitations:** Verification is a human step: fill researcher_verified after checking the NSS layout/questionnaire.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [],
+  "evidence_class": "audit"
+}

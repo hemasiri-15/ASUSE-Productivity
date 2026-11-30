@@ -1,0 +1,158 @@
+[
+  {
+    "feature": "ict_use_count",
+    "extreme_missing_rate": 0.7639257294,
+    "rest_missing_rate": 0.668634924,
+    "missing_rate_difference": 0.0952908054
+  },
+  {
+    "feature": "asinh_land",
+    "extreme_missing_rate": 0.3289124668,
+    "rest_missing_rate": 0.4173600301,
+    "missing_rate_difference": -0.0884475632
+  },
+  {
+    "feature": "asinh_inventory",
+    "extreme_missing_rate": 0.3925729443,
+    "rest_missing_rate": 0.3488915132,
+    "missing_rate_difference": 0.0436814311
+  },
+  {
+    "feature": "asinh_interest",
+    "extreme_missing_rate": 0.9522546419,
+    "rest_missing_rate": 0.942374792,
+    "missing_rate_difference": 0.0098798499
+  },
+  {
+    "feature": "tech_course",
+    "extreme_missing_rate": 0.023872679,
+    "rest_missing_rate": 0.0145203715,
+    "missing_rate_difference": 0.0093523076
+  },
+  {
+    "feature": "asinh_assets_owned",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0067904879,
+    "missing_rate_difference": -0.0067904879
+  },
+  {
+    "feature": "asinh_loans",
+    "extreme_missing_rate": 0.9204244032,
+    "rest_missing_rate": 0.9148102421,
+    "missing_rate_difference": 0.0056141611
+  },
+  {
+    "feature": "part_time_share",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "months_operated_217",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "years_operation_214",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "female_worker_share",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "hours_per_day_218",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "broad_activity",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "rural_urban",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "nss_region",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "location_212",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "ownership_204",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "nic2",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "education_205",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "social_group_207",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "registered",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "est_type",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "franchisee",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "bank_account_211",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "uses_computer",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  },
+  {
+    "feature": "uses_internet",
+    "extreme_missing_rate": 0.0,
+    "rest_missing_rate": 0.0,
+    "missing_rate_difference": 0.0
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "spec": "all",
+    "n_features": 41,
+    "val_wRMSE": 0.6399,
+    "delta_vs_all": null,
+    "delta_lo": null,
+    "delta_hi": null
+  },
+  {
+    "spec": "establishment+workforce",
+    "n_features": 32,
+    "val_wRMSE": 0.6852,
+    "delta_vs_all": 0.0453,
+    "delta_lo": 0.04,
+    "delta_hi": 0.0511
+  },
+  {
+    "spec": "establishment+finance",
+    "n_features": 33,
+    "val_wRMSE": 0.6962,
+    "delta_vs_all": 0.0563,
+    "delta_lo": 0.049,
+    "delta_hi": 0.0638
+  },
+  {
+    "spec": "establishment+capital",
+    "n_features": 33,
+    "val_wRMSE": 0.6627,
+    "delta_vs_all": 0.0228,
+    "delta_lo": 0.0192,
+    "delta_hi": 0.0269
+  },
+  {
+    "spec": "establishment+ICT",
+    "n_features": 33,
+    "val_wRMSE": 0.6996,
+    "delta_vs_all": 0.0597,
+    "delta_lo": 0.0535,
+    "delta_hi": 0.0667
+  },
+  {
+    "spec": "workforce+capital",
+    "n_features": 5,
+    "val_wRMSE": 0.7612,
+    "delta_vs_all": 0.1213,
+    "delta_lo": 0.1091,
+    "delta_hi": 0.1324
+  },
+  {
+    "spec": "workforce+ICT",
+    "n_features": 5,
+    "val_wRMSE": 0.8323,
+    "delta_vs_all": 0.1924,
+    "delta_lo": 0.1746,
+    "delta_hi": 0.2107
+  },
+  {
+    "spec": "finance+capital",
+    "n_features": 6,
+    "val_wRMSE": 0.8097,
+    "delta_vs_all": 0.1698,
+    "delta_lo": 0.1548,
+    "delta_hi": 0.1833
+  },
+  {
+    "spec": "drop_ict",
+    "n_features": 38,
+    "val_wRMSE": 0.6409,
+    "delta_vs_all": 0.001,
+    "delta_lo": -0.0003,
+    "delta_hi": 0.0023
+  },
+  {
+    "spec": "drop_capital",
+    "n_features": 38,
+    "val_wRMSE": 0.6751,
+    "delta_vs_all": 0.0352,
+    "delta_lo": 0.0306,
+    "delta_hi": 0.0405
+  }
+]

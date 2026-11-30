@@ -1,0 +1,50 @@
+[
+  {
+    "variant": "baseline (weighted fit)",
+    "label": "primary",
+    "val_wRMSE": 0.6399,
+    "delta_vs_baseline": null,
+    "delta_lo": null,
+    "delta_hi": null
+  },
+  {
+    "variant": "unweighted fit",
+    "label": "sensitivity",
+    "val_wRMSE": 0.6339,
+    "delta_vs_baseline": -0.006,
+    "delta_lo": -0.0084,
+    "delta_hi": -0.0035
+  },
+  {
+    "variant": "fit weights trimmed at p99 (SENSITIVITY ONLY)",
+    "label": "sensitivity",
+    "val_wRMSE": 0.6387,
+    "delta_vs_baseline": -0.0012,
+    "delta_lo": -0.0024,
+    "delta_hi": 0.0004
+  },
+  {
+    "variant": "drop ICT group",
+    "label": "sensitivity",
+    "val_wRMSE": 0.6409,
+    "delta_vs_baseline": 0.001,
+    "delta_lo": -0.0003,
+    "delta_hi": 0.0023
+  },
+  {
+    "variant": "drop unverified-mapping variables",
+    "label": "sensitivity",
+    "val_wRMSE": 0.6565,
+    "delta_vs_baseline": 0.0166,
+    "delta_lo": 0.0139,
+    "delta_hi": 0.0193
+  },
+  {
+    "variant": "ADD denominator-coupled (log_workers, capital_per_worker) - NOT a primary spec",
+    "label": "coupled-sensitivity",
+    "val_wRMSE": 0.6324,
+    "delta_vs_baseline": -0.0075,
+    "delta_lo": -0.0102,
+    "delta_hi": -0.0047
+  }
+]

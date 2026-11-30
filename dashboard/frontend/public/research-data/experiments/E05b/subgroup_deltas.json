@@ -1,0 +1,92 @@
+[
+  {
+    "dimension": "rural_urban",
+    "level": "rural",
+    "n": 52407,
+    "spec": "drop_ict",
+    "wRMSE_without": 0.5947632154,
+    "wRMSE_all": 0.5939385604,
+    "delta": 0.000824655
+  },
+  {
+    "dimension": "rural_urban",
+    "level": "rural",
+    "n": 52407,
+    "spec": "drop_capital",
+    "wRMSE_without": 0.6314558964,
+    "wRMSE_all": 0.5939385604,
+    "delta": 0.0375173361
+  },
+  {
+    "dimension": "rural_urban",
+    "level": "urban",
+    "n": 48093,
+    "spec": "drop_ict",
+    "wRMSE_without": 0.6849192111,
+    "wRMSE_all": 0.6837243761,
+    "delta": 0.001194835
+  },
+  {
+    "dimension": "rural_urban",
+    "level": "urban",
+    "n": 48093,
+    "spec": "drop_capital",
+    "wRMSE_without": 0.7170559143,
+    "wRMSE_all": 0.6837243761,
+    "delta": 0.0333315382
+  },
+  {
+    "dimension": "broad_activity",
+    "level": "manufacturing",
+    "n": 28025,
+    "spec": "drop_ict",
+    "wRMSE_without": 0.5747767065,
+    "wRMSE_all": 0.573047156,
+    "delta": 0.0017295506
+  },
+  {
+    "dimension": "broad_activity",
+    "level": "manufacturing",
+    "n": 28025,
+    "spec": "drop_capital",
+    "wRMSE_without": 0.6073719959,
+    "wRMSE_all": 0.573047156,
+    "delta": 0.0343248399
+  },
+  {
+    "dimension": "broad_activity",
+    "level": "other_services",
+    "n": 50204,
+    "spec": "drop_ict",
+    "wRMSE_without": 0.5795465345,
+    "wRMSE_all": 0.5784603846,
+    "delta": 0.0010861499
+  },
+  {
+    "dimension": "broad_activity",
+    "level": "other_services",
+    "n": 50204,
+    "spec": "drop_capital",
+    "wRMSE_without": 0.6057606213,
+    "wRMSE_all": 0.5784603846,
+    "delta": 0.0273002367
+  },
+  {
+    "dimension": "broad_activity",
+    "level": "trade",
+    "n": 22271,
+    "spec": "drop_ict",
+    "wRMSE_without": 0.773146233,
+    "wRMSE_all": 0.7726974343,
+    "delta": 0.0004487987
+  },
+  {
+    "dimension": "broad_activity",
+    "level": "trade",
+    "n": 22271,
+    "spec": "drop_capital",
+    "wRMSE_without": 0.8180361808,
+    "wRMSE_all": 0.7726974343,
+    "delta": 0.0453387465
+  }
+]

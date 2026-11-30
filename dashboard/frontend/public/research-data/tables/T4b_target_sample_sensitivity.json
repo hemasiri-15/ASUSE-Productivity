@@ -1,0 +1,66 @@
+[
+  {
+    "analysis": "baseline (asinh scale)",
+    "n": 100500,
+    "wRMSE": 0.6399,
+    "wMAE": 0.4089,
+    "wR2": 0.5779,
+    "note": "primary"
+  },
+  {
+    "analysis": "RAW scale: sinh(pred) vs sinh(y) (retransformation, biased)",
+    "n": 100500,
+    "wRMSE": 8531.4062,
+    "wMAE": 3825.4878,
+    "wR2": 0.402,
+    "note": "sensitivity; heavy tails dominate MAE/RMSE"
+  },
+  {
+    "analysis": "RAW scale: model trained on raw target",
+    "n": 100500,
+    "wRMSE": 8402.2879,
+    "wMAE": 3990.3617,
+    "wR2": 0.42,
+    "note": "sensitivity; trained directly on sinh(target)"
+  },
+  {
+    "analysis": "EXCLUDE zero/negative GVA (target<=0) from train+val",
+    "n": 100458,
+    "wRMSE": 0.5339,
+    "wMAE": 0.3991,
+    "wR2": 0.6651,
+    "note": "sample sensitivity; own validation subset"
+  },
+  {
+    "analysis": "baseline model, evaluated on positive-target rows only",
+    "n": 100458,
+    "wRMSE": 0.5388,
+    "wMAE": 0.4025,
+    "wR2": 0.6589,
+    "note": "same rows as previous line (reference)"
+  },
+  {
+    "analysis": "evaluation excluding 1%/99% target tails (EVAL ONLY)",
+    "n": 98513,
+    "wRMSE": 0.5072,
+    "wMAE": 0.3863,
+    "wR2": 0.6417,
+    "note": "outlier sensitivity; model unchanged; not a recommended analysis"
+  },
+  {
+    "analysis": "evaluation excluding top-1% weights (EVAL ONLY)",
+    "n": 99497,
+    "wRMSE": 0.6592,
+    "wMAE": 0.4108,
+    "wR2": 0.5568,
+    "note": "weight-concentration sensitivity"
+  },
+  {
+    "analysis": "12-month reference-period subset (train+val)",
+    "n": 690,
+    "wRMSE": 2.8622,
+    "wMAE": 1.0777,
+    "wR2": 0.0313,
+    "note": "period_months used only as a sample filter, never a predictor"
+  }
+]

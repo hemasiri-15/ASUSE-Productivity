@@ -1,0 +1,54 @@
+{
+  "id": "E02a",
+  "path": "experiments/E02_nonlinear_models/E02a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E02a",
+    "name": "Model comparison",
+    "question": "How do model families compare out of sample (validation PSUs)?",
+    "stage": "06",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T07:40:27+00:00",
+    "model": "ridge, lasso, enet, hgb, rf, et",
+    "validation": "train -> val PSU-grouped; metric wRMSE",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E02a: Model comparison\n\n**Question.** How do model families compare out of sample (validation PSUs)?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** best=hgb val wRMSE=0.6339 [0.5760,0.7058]\n\n**Observation (code-level, not a substantive finding):** Validation ranking of model families (not the test set).\n\n**Limitations:** Bootstrap interval reflects PSU clustering only. RF/ET use <=150k training rows. Single split.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "model_comparison",
+      "file": "research-data/experiments/E02a/model_comparison.json",
+      "rows": 8,
+      "columns": [
+        "family",
+        "weighted_fit",
+        "weights_applied",
+        "n_train_used",
+        "n_val",
+        "fit_seconds",
+        "train_MAE",
+        "train_RMSE",
+        "train_MedAE",
+        "train_R2",
+        "train_wMAE",
+        "train_wRMSE",
+        "train_wR2",
+        "train_wMedAE",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE",
+        "gap_RMSE_val_minus_train"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

@@ -1,0 +1,2706 @@
+[
+  {
+    "feature": "rural_urban",
+    "group": "Extreme 1%",
+    "category": "rural",
+    "weighted_count": 290969.2207,
+    "weighted_share": 0.6385319647,
+    "n": 206
+  },
+  {
+    "feature": "rural_urban",
+    "group": "Extreme 1%",
+    "category": "urban",
+    "weighted_count": 164715.4385,
+    "weighted_share": 0.3614680353,
+    "n": 171
+  },
+  {
+    "feature": "rural_urban",
+    "group": "Remaining 99%",
+    "category": "rural",
+    "weighted_count": 2647597.6741,
+    "weighted_share": 0.5052608228,
+    "n": 19465
+  },
+  {
+    "feature": "rural_urban",
+    "group": "Remaining 99%",
+    "category": "urban",
+    "weighted_count": 2592463.606,
+    "weighted_share": 0.4947391772,
+    "n": 17793
+  },
+  {
+    "feature": "broad_activity",
+    "group": "Extreme 1%",
+    "category": "trade",
+    "weighted_count": 203836.317,
+    "weighted_share": 0.4473188045,
+    "n": 136
+  },
+  {
+    "feature": "broad_activity",
+    "group": "Extreme 1%",
+    "category": "other_services",
+    "weighted_count": 134305.1959,
+    "weighted_share": 0.2947327569,
+    "n": 133
+  },
+  {
+    "feature": "broad_activity",
+    "group": "Extreme 1%",
+    "category": "manufacturing",
+    "weighted_count": 117543.1463,
+    "weighted_share": 0.2579484385,
+    "n": 108
+  },
+  {
+    "feature": "broad_activity",
+    "group": "Remaining 99%",
+    "category": "other_services",
+    "weighted_count": 2253807.5444,
+    "weighted_share": 0.4301109136,
+    "n": 18621
+  },
+  {
+    "feature": "broad_activity",
+    "group": "Remaining 99%",
+    "category": "trade",
+    "weighted_count": 1499573.6413,
+    "weighted_share": 0.2861748291,
+    "n": 8234
+  },
+  {
+    "feature": "broad_activity",
+    "group": "Remaining 99%",
+    "category": "manufacturing",
+    "weighted_count": 1486680.0944,
+    "weighted_share": 0.2837142573,
+    "n": 10403
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "47",
+    "weighted_count": 194083.9629,
+    "weighted_share": 0.4259172631,
+    "n": 124
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "14",
+    "weighted_count": 53222.9048,
+    "weighted_share": 0.1167976664,
+    "n": 44
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "68",
+    "weighted_count": 36117.6051,
+    "weighted_share": 0.0792600856,
+    "n": 40
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "13",
+    "weighted_count": 23146.9639,
+    "weighted_share": 0.0507960131,
+    "n": 14
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "96",
+    "weighted_count": 22631.9489,
+    "weighted_share": 0.0496658126,
+    "n": 16
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "77",
+    "weighted_count": 15366.5087,
+    "weighted_share": 0.0337218039,
+    "n": 5
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "86",
+    "weighted_count": 10889.7266,
+    "weighted_share": 0.0238975054,
+    "n": 6
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "49",
+    "weighted_count": 10687.7456,
+    "weighted_share": 0.0234542581,
+    "n": 10
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "46",
+    "weighted_count": 9752.3541,
+    "weighted_share": 0.0214015414,
+    "n": 12
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "10",
+    "weighted_count": 9729.0762,
+    "weighted_share": 0.021350458,
+    "n": 12
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "82",
+    "weighted_count": 8001.3338,
+    "weighted_share": 0.0175589273,
+    "n": 4
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "32",
+    "weighted_count": 6892.7408,
+    "weighted_share": 0.0151261199,
+    "n": 6
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "12",
+    "weighted_count": 6850.9091,
+    "weighted_share": 0.0150343203,
+    "n": 4
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "95",
+    "weighted_count": 6693.6766,
+    "weighted_share": 0.0146892735,
+    "n": 9
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "31",
+    "weighted_count": 5802.7853,
+    "weighted_share": 0.0127342125,
+    "n": 2
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "85",
+    "weighted_count": 5370.271,
+    "weighted_share": 0.0117850599,
+    "n": 9
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "81",
+    "weighted_count": 5179.6757,
+    "weighted_share": 0.0113667985,
+    "n": 5
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "90",
+    "weighted_count": 3333.7806,
+    "weighted_share": 0.0073159816,
+    "n": 3
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "17",
+    "weighted_count": 3140.8696,
+    "weighted_share": 0.0068926384,
+    "n": 2
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "16",
+    "weighted_count": 3060.6586,
+    "weighted_share": 0.0067166154,
+    "n": 8
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "23",
+    "weighted_count": 2798.2521,
+    "weighted_share": 0.0061407643,
+    "n": 8
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "94",
+    "weighted_count": 2572.8,
+    "weighted_share": 0.0056460097,
+    "n": 8
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "74",
+    "weighted_count": 2567.2067,
+    "weighted_share": 0.0056337352,
+    "n": 2
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "56",
+    "weighted_count": 1961.3294,
+    "weighted_share": 0.0043041374,
+    "n": 5
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "45",
+    "weighted_count": 1520.2142,
+    "weighted_share": 0.0033361101,
+    "n": 3
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "64",
+    "weighted_count": 815.5715,
+    "weighted_share": 0.0017897717,
+    "n": 4
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "66",
+    "weighted_count": 766.9904,
+    "weighted_share": 0.0016831605,
+    "n": 2
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "75",
+    "weighted_count": 688.5,
+    "weighted_share": 0.0015109133,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "38",
+    "weighted_count": 639.992,
+    "weighted_share": 0.0014044625,
+    "n": 3
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "15",
+    "weighted_count": 607.3594,
+    "weighted_share": 0.0013328502,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "22",
+    "weighted_count": 607.3594,
+    "weighted_share": 0.0013328502,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "25",
+    "weighted_count": 72.3,
+    "weighted_share": 0.0001586624,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "33",
+    "weighted_count": 63.36,
+    "weighted_share": 0.0001390435,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "18",
+    "weighted_count": 27.3929,
+    "weighted_share": 6.01137e-05,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Extreme 1%",
+    "category": "59",
+    "weighted_count": 20.5333,
+    "weighted_share": 4.50603e-05,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "47",
+    "weighted_count": 1398525.2056,
+    "weighted_share": 0.266891002,
+    "n": 7543
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "14",
+    "weighted_count": 626057.7823,
+    "weighted_share": 0.1194752788,
+    "n": 4308
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "49",
+    "weighted_count": 494473.164,
+    "weighted_share": 0.0943640041,
+    "n": 3192
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "68",
+    "weighted_count": 426506.8249,
+    "weighted_share": 0.0813934804,
+    "n": 3119
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "56",
+    "weighted_count": 276832.0356,
+    "weighted_share": 0.0528299233,
+    "n": 3363
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "96",
+    "weighted_count": 273630.361,
+    "weighted_share": 0.0522189239,
+    "n": 2052
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "13",
+    "weighted_count": 205613.9119,
+    "weighted_share": 0.0392388373,
+    "n": 692
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "85",
+    "weighted_count": 165888.0497,
+    "weighted_share": 0.0316576545,
+    "n": 1742
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "10",
+    "weighted_count": 153879.6886,
+    "weighted_share": 0.0293660094,
+    "n": 1432
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "95",
+    "weighted_count": 129980.4127,
+    "weighted_share": 0.0248051322,
+    "n": 1051
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "86",
+    "weighted_count": 95944.8955,
+    "weighted_share": 0.0183098804,
+    "n": 985
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "46",
+    "weighted_count": 90314.6491,
+    "weighted_share": 0.0172354185,
+    "n": 592
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "45",
+    "weighted_count": 88214.62,
+    "weighted_share": 0.0168346543,
+    "n": 1021
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "32",
+    "weighted_count": 81120.1882,
+    "weighted_share": 0.0154807709,
+    "n": 450
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "81",
+    "weighted_count": 78874.9605,
+    "weighted_share": 0.0150522973,
+    "n": 426
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "12",
+    "weighted_count": 76157.08,
+    "weighted_share": 0.0145336239,
+    "n": 314
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "16",
+    "weighted_count": 54926.8714,
+    "weighted_share": 0.0104821048,
+    "n": 329
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "77",
+    "weighted_count": 50284.4401,
+    "weighted_share": 0.009596155,
+    "n": 457
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "31",
+    "weighted_count": 49735.1499,
+    "weighted_share": 0.0094913298,
+    "n": 395
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "25",
+    "weighted_count": 44083.3551,
+    "weighted_share": 0.0084127556,
+    "n": 486
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "94",
+    "weighted_count": 42766.3334,
+    "weighted_share": 0.0081614186,
+    "n": 374
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "23",
+    "weighted_count": 36514.2975,
+    "weighted_share": 0.0069682959,
+    "n": 375
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "63",
+    "weighted_count": 28317.6446,
+    "weighted_share": 0.0054040675,
+    "n": 236
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "90",
+    "weighted_count": 27346.075,
+    "weighted_share": 0.0052186556,
+    "n": 173
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "82",
+    "weighted_count": 26625.3485,
+    "weighted_share": 0.005081114,
+    "n": 288
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "74",
+    "weighted_count": 23157.8129,
+    "weighted_share": 0.0044193783,
+    "n": 203
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "69",
+    "weighted_count": 21988.5566,
+    "weighted_share": 0.0041962404,
+    "n": 128
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "33",
+    "weighted_count": 17345.9779,
+    "weighted_share": 0.0033102624,
+    "n": 154
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "38",
+    "weighted_count": 16237.985,
+    "weighted_share": 0.0030988159,
+    "n": 124
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "55",
+    "weighted_count": 13527.6811,
+    "weighted_share": 0.0025815883,
+    "n": 126
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "64",
+    "weighted_count": 12410.8042,
+    "weighted_share": 0.0023684464,
+    "n": 125
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "66",
+    "weighted_count": 11201.2071,
+    "weighted_share": 0.0021376099,
+    "n": 94
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "17",
+    "weighted_count": 10925.72,
+    "weighted_share": 0.0020850367,
+    "n": 62
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "15",
+    "weighted_count": 10367.2986,
+    "weighted_share": 0.001978469,
+    "n": 62
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "18",
+    "weighted_count": 9851.6182,
+    "weighted_share": 0.0018800578,
+    "n": 104
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "28",
+    "weighted_count": 9302.6159,
+    "weighted_share": 0.0017752876,
+    "n": 36
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "92",
+    "weighted_count": 6062.1565,
+    "weighted_share": 0.0011568866,
+    "n": 42
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "11",
+    "weighted_count": 5212.903,
+    "weighted_share": 0.0009948172,
+    "n": 75
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "52",
+    "weighted_count": 5058.4258,
+    "weighted_share": 0.0009653371,
+    "n": 59
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "93",
+    "weighted_count": 5020.829,
+    "weighted_share": 0.0009581623,
+    "n": 49
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "22",
+    "weighted_count": 4801.4254,
+    "weighted_share": 0.0009162918,
+    "n": 52
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "53",
+    "weighted_count": 4325.1316,
+    "weighted_share": 0.0008253971,
+    "n": 26
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "20",
+    "weighted_count": 3700.8221,
+    "weighted_share": 0.0007062555,
+    "n": 40
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "79",
+    "weighted_count": 3353.1059,
+    "weighted_share": 0.0006398982,
+    "n": 41
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "24",
+    "weighted_count": 3316.2847,
+    "weighted_share": 0.0006328714,
+    "n": 48
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "75",
+    "weighted_count": 2184.8902,
+    "weighted_share": 0.0004169589,
+    "n": 11
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "27",
+    "weighted_count": 2059.3068,
+    "weighted_share": 0.0003929929,
+    "n": 27
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "91",
+    "weighted_count": 1972.1663,
+    "weighted_share": 0.0003763632,
+    "n": 11
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "29",
+    "weighted_count": 1821.5175,
+    "weighted_share": 0.0003476138,
+    "n": 20
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "36",
+    "weighted_count": 1581.9925,
+    "weighted_share": 0.0003019034,
+    "n": 18
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "62",
+    "weighted_count": 1463.4029,
+    "weighted_share": 0.0002792721,
+    "n": 15
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "61",
+    "weighted_count": 1394.1104,
+    "weighted_share": 0.0002660485,
+    "n": 23
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "71",
+    "weighted_count": 1202.2628,
+    "weighted_share": 0.0002294368,
+    "n": 16
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "50",
+    "weighted_count": 1048.4967,
+    "weighted_share": 0.0002000925,
+    "n": 10
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "30",
+    "weighted_count": 945.4329,
+    "weighted_share": 0.000180424,
+    "n": 3
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "58",
+    "weighted_count": 865.7472,
+    "weighted_share": 0.000165217,
+    "n": 5
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "21",
+    "weighted_count": 798.9002,
+    "weighted_share": 0.0001524601,
+    "n": 4
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "59",
+    "weighted_count": 754.9028,
+    "weighted_share": 0.0001440637,
+    "n": 15
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "80",
+    "weighted_count": 602.9737,
+    "weighted_share": 0.00011507,
+    "n": 4
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "78",
+    "weighted_count": 381.0548,
+    "weighted_share": 7.27195e-05,
+    "n": 8
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "19",
+    "weighted_count": 262.5,
+    "weighted_share": 5.00948e-05,
+    "n": 8
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "26",
+    "weighted_count": 214.7796,
+    "weighted_share": 4.0988e-05,
+    "n": 4
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "35",
+    "weighted_count": 183.8333,
+    "weighted_share": 3.50823e-05,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "87",
+    "weighted_count": 154.8615,
+    "weighted_share": 2.95534e-05,
+    "n": 3
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "60",
+    "weighted_count": 99.3333,
+    "weighted_share": 1.89565e-05,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "73",
+    "weighted_count": 77.0758,
+    "weighted_share": 1.4709e-05,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "37",
+    "weighted_count": 76.6234,
+    "weighted_share": 1.46226e-05,
+    "n": 1
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "70",
+    "weighted_count": 70.6682,
+    "weighted_share": 1.34861e-05,
+    "n": 3
+  },
+  {
+    "feature": "nic2",
+    "group": "Remaining 99%",
+    "category": "88",
+    "weighted_count": 62.7407,
+    "weighted_share": 1.19733e-05,
+    "n": 1
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "102",
+    "weighted_count": 67747.8403,
+    "weighted_share": 0.1486726378,
+    "n": 20
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "093",
+    "weighted_count": 57612.7742,
+    "weighted_share": 0.1264312349,
+    "n": 29
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "361",
+    "weighted_count": 38782.562,
+    "weighted_share": 0.0851083336,
+    "n": 10
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "274",
+    "weighted_count": 34909.8404,
+    "weighted_share": 0.0766096459,
+    "n": 22
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "231",
+    "weighted_count": 29836.9147,
+    "weighted_share": 0.0654771103,
+    "n": 10
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "272",
+    "weighted_count": 25770.5783,
+    "weighted_share": 0.0565535349,
+    "n": 27
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "193",
+    "weighted_count": 21964.3134,
+    "weighted_share": 0.0482006865,
+    "n": 8
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "322",
+    "weighted_count": 14318.9068,
+    "weighted_share": 0.0314228415,
+    "n": 32
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "192",
+    "weighted_count": 13777.2732,
+    "weighted_share": 0.0302342265,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "085",
+    "weighted_count": 13580.3291,
+    "weighted_share": 0.0298020327,
+    "n": 16
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "194",
+    "weighted_count": 11803.232,
+    "weighted_share": 0.025902193,
+    "n": 10
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "091",
+    "weighted_count": 10900.2436,
+    "weighted_share": 0.0239205849,
+    "n": 8
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "195",
+    "weighted_count": 10512.5,
+    "weighted_share": 0.0230696816,
+    "n": 4
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "082",
+    "weighted_count": 6712.7627,
+    "weighted_share": 0.014731158,
+    "n": 9
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "213",
+    "weighted_count": 6541.6376,
+    "weighted_share": 0.0143556239,
+    "n": 8
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "283",
+    "weighted_count": 6483.3333,
+    "weighted_share": 0.0142276751,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "081",
+    "weighted_count": 6338.9999,
+    "weighted_share": 0.0139109355,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "241",
+    "weighted_count": 5419.557,
+    "weighted_share": 0.011893218,
+    "n": 7
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "276",
+    "weighted_count": 5146.25,
+    "weighted_share": 0.0112934458,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "084",
+    "weighted_count": 5067.2278,
+    "weighted_share": 0.0111200316,
+    "n": 4
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "083",
+    "weighted_count": 4611.0,
+    "weighted_share": 0.0101188397,
+    "n": 5
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "032",
+    "weighted_count": 4474.1714,
+    "weighted_share": 0.0098185693,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "271",
+    "weighted_count": 3927.0,
+    "weighted_share": 0.0086178016,
+    "n": 7
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "294",
+    "weighted_count": 3790.8769,
+    "weighted_share": 0.0083190795,
+    "n": 8
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "236",
+    "weighted_count": 3649.5714,
+    "weighted_share": 0.0080089846,
+    "n": 3
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "092",
+    "weighted_count": 3427.4916,
+    "weighted_share": 0.0075216304,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "291",
+    "weighted_count": 3184.1429,
+    "weighted_share": 0.0069876017,
+    "n": 5
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "281",
+    "weighted_count": 3001.4091,
+    "weighted_share": 0.0065865924,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "333",
+    "weighted_count": 2827.9373,
+    "weighted_share": 0.0062059085,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "362",
+    "weighted_count": 2727.2976,
+    "weighted_share": 0.0059850547,
+    "n": 4
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "331",
+    "weighted_count": 2201.0309,
+    "weighted_share": 0.0048301624,
+    "n": 5
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "095",
+    "weighted_count": 1951.111,
+    "weighted_share": 0.0042817132,
+    "n": 5
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "233",
+    "weighted_count": 1916.0395,
+    "weighted_share": 0.0042047487,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "245",
+    "weighted_count": 1805.157,
+    "weighted_share": 0.0039614171,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "013",
+    "weighted_count": 1746.792,
+    "weighted_share": 0.0038333351,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "051",
+    "weighted_count": 1536.2257,
+    "weighted_share": 0.0033712474,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "293",
+    "weighted_count": 1518.8334,
+    "weighted_share": 0.0033330799,
+    "n": 3
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "184",
+    "weighted_count": 1341.6665,
+    "weighted_share": 0.0029442872,
+    "n": 5
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "282",
+    "weighted_count": 1331.4398,
+    "weighted_share": 0.0029218447,
+    "n": 5
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "242",
+    "weighted_count": 1304.6727,
+    "weighted_share": 0.0028631043,
+    "n": 3
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "062",
+    "weighted_count": 1287.7546,
+    "weighted_share": 0.0028259775,
+    "n": 3
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "101",
+    "weighted_count": 1280.8125,
+    "weighted_share": 0.0028107431,
+    "n": 1
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "031",
+    "weighted_count": 1118.6953,
+    "weighted_share": 0.0024549769,
+    "n": 3
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "273",
+    "weighted_count": 964.0762,
+    "weighted_share": 0.0021156653,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "234",
+    "weighted_count": 954.6538,
+    "weighted_share": 0.0020949878,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "334",
+    "weighted_count": 843.4084,
+    "weighted_share": 0.0018508598,
+    "n": 6
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "222",
+    "weighted_count": 803.6842,
+    "weighted_share": 0.001763685,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "021",
+    "weighted_count": 739.2,
+    "weighted_share": 0.0016221744,
+    "n": 1
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "321",
+    "weighted_count": 649.2969,
+    "weighted_share": 0.0014248821,
+    "n": 5
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "232",
+    "weighted_count": 500.3609,
+    "weighted_share": 0.001098042,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "061",
+    "weighted_count": 305.077,
+    "weighted_share": 0.0006694915,
+    "n": 2
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "275",
+    "weighted_count": 302.0,
+    "weighted_share": 0.000662739,
+    "n": 1
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "201",
+    "weighted_count": 196.375,
+    "weighted_share": 0.0004309449,
+    "n": 1
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "151",
+    "weighted_count": 132.75,
+    "weighted_share": 0.0002913199,
+    "n": 3
+  },
+  {
+    "feature": "nss_region",
+    "group": "Extreme 1%",
+    "category": "244",
+    "weighted_count": 105.5714,
+    "weighted_share": 0.0002316764,
+    "n": 1
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "093",
+    "weighted_count": 263342.1566,
+    "weighted_share": 0.050255549,
+    "n": 1201
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "193",
+    "weighted_count": 240280.6428,
+    "weighted_share": 0.0458545482,
+    "n": 829
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "102",
+    "weighted_count": 185546.4536,
+    "weighted_share": 0.0354092145,
+    "n": 575
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "095",
+    "weighted_count": 165694.0728,
+    "weighted_share": 0.0316206365,
+    "n": 1200
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "322",
+    "weighted_count": 164425.1949,
+    "weighted_share": 0.031378487,
+    "n": 1396
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "194",
+    "weighted_count": 154343.9638,
+    "weighted_share": 0.0294546105,
+    "n": 692
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "361",
+    "weighted_count": 141976.9888,
+    "weighted_share": 0.0270945283,
+    "n": 874
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "294",
+    "weighted_count": 139262.2486,
+    "weighted_share": 0.0265764542,
+    "n": 571
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "195",
+    "weighted_count": 134819.4037,
+    "weighted_share": 0.0257285929,
+    "n": 492
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "192",
+    "weighted_count": 133831.0664,
+    "weighted_share": 0.0255399812,
+    "n": 601
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "101",
+    "weighted_count": 129048.3348,
+    "weighted_share": 0.0246272568,
+    "n": 1154
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "331",
+    "weighted_count": 128957.9331,
+    "weighted_share": 0.0246100048,
+    "n": 864
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "032",
+    "weighted_count": 126568.3832,
+    "weighted_share": 0.0241539891,
+    "n": 1035
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "283",
+    "weighted_count": 125307.2658,
+    "weighted_share": 0.0239133207,
+    "n": 658
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "282",
+    "weighted_count": 123043.6956,
+    "weighted_share": 0.0234813467,
+    "n": 1147
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "092",
+    "weighted_count": 117798.7893,
+    "weighted_share": 0.0224804221,
+    "n": 794
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "293",
+    "weighted_count": 113964.5222,
+    "weighted_share": 0.0217487003,
+    "n": 799
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "334",
+    "weighted_count": 113828.6063,
+    "weighted_share": 0.0217227624,
+    "n": 1037
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "274",
+    "weighted_count": 113567.6722,
+    "weighted_share": 0.0216729664,
+    "n": 341
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "272",
+    "weighted_count": 102372.4282,
+    "weighted_share": 0.0195364945,
+    "n": 551
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "082",
+    "weighted_count": 101345.522,
+    "weighted_share": 0.0193405223,
+    "n": 627
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "071",
+    "weighted_count": 99023.6081,
+    "weighted_share": 0.0188974141,
+    "n": 923
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "362",
+    "weighted_count": 93352.638,
+    "weighted_share": 0.0178151806,
+    "n": 650
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "271",
+    "weighted_count": 88151.9125,
+    "weighted_share": 0.0168226873,
+    "n": 753
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "241",
+    "weighted_count": 85761.2458,
+    "weighted_share": 0.0163664586,
+    "n": 589
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "233",
+    "weighted_count": 84436.8194,
+    "weighted_share": 0.0161137084,
+    "n": 698
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "085",
+    "weighted_count": 83612.7987,
+    "weighted_share": 0.0159564544,
+    "n": 293
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "281",
+    "weighted_count": 73788.3705,
+    "weighted_share": 0.0140815854,
+    "n": 582
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "091",
+    "weighted_count": 72983.7316,
+    "weighted_share": 0.0139280302,
+    "n": 368
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "202",
+    "weighted_count": 71461.4555,
+    "weighted_share": 0.0136375229,
+    "n": 575
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "222",
+    "weighted_count": 64852.7369,
+    "weighted_share": 0.0123763318,
+    "n": 610
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "231",
+    "weighted_count": 64015.4638,
+    "weighted_share": 0.0122165487,
+    "n": 457
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "211",
+    "weighted_count": 63769.6845,
+    "weighted_share": 0.0121696448,
+    "n": 606
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "236",
+    "weighted_count": 62150.7726,
+    "weighted_share": 0.0118606958,
+    "n": 281
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "333",
+    "weighted_count": 61451.017,
+    "weighted_share": 0.0117271562,
+    "n": 549
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "245",
+    "weighted_count": 59195.7442,
+    "weighted_share": 0.0112967656,
+    "n": 440
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "242",
+    "weighted_count": 57659.4437,
+    "weighted_share": 0.0110035819,
+    "n": 544
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "273",
+    "weighted_count": 57622.9385,
+    "weighted_share": 0.0109966154,
+    "n": 293
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "213",
+    "weighted_count": 55882.0514,
+    "weighted_share": 0.0106643889,
+    "n": 256
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "061",
+    "weighted_count": 51965.088,
+    "weighted_share": 0.0099168856,
+    "n": 681
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "051",
+    "weighted_count": 50803.759,
+    "weighted_share": 0.0096952605,
+    "n": 763
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "212",
+    "weighted_count": 49832.2914,
+    "weighted_share": 0.0095098681,
+    "n": 354
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "332",
+    "weighted_count": 47941.1978,
+    "weighted_share": 0.0091489766,
+    "n": 452
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "081",
+    "weighted_count": 46754.7857,
+    "weighted_share": 0.0089225647,
+    "n": 251
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "234",
+    "weighted_count": 44919.7404,
+    "weighted_share": 0.0085723693,
+    "n": 349
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "275",
+    "weighted_count": 43633.5775,
+    "weighted_share": 0.0083269212,
+    "n": 174
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "232",
+    "weighted_count": 38830.8992,
+    "weighted_share": 0.0074103903,
+    "n": 390
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "276",
+    "weighted_count": 38405.2498,
+    "weighted_share": 0.0073291604,
+    "n": 146
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "031",
+    "weighted_count": 37880.7231,
+    "weighted_share": 0.0072290611,
+    "n": 278
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "201",
+    "weighted_count": 37446.8612,
+    "weighted_share": 0.007146264,
+    "n": 346
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "084",
+    "weighted_count": 37009.1388,
+    "weighted_share": 0.0070627302,
+    "n": 233
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "321",
+    "weighted_count": 32254.1734,
+    "weighted_share": 0.0061553046,
+    "n": 430
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "182",
+    "weighted_count": 27361.4893,
+    "weighted_share": 0.0052215972,
+    "n": 287
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "062",
+    "weighted_count": 27248.0799,
+    "weighted_share": 0.0051999544,
+    "n": 161
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "083",
+    "weighted_count": 26704.5005,
+    "weighted_share": 0.0050962191,
+    "n": 147
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "013",
+    "weighted_count": 26352.2814,
+    "weighted_share": 0.0050290025,
+    "n": 361
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "191",
+    "weighted_count": 22196.921,
+    "weighted_share": 0.0042360041,
+    "n": 214
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "021",
+    "weighted_count": 20834.374,
+    "weighted_share": 0.0039759791,
+    "n": 291
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "291",
+    "weighted_count": 19895.1438,
+    "weighted_share": 0.0037967388,
+    "n": 258
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "235",
+    "weighted_count": 19672.005,
+    "weighted_share": 0.0037541555,
+    "n": 281
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "181",
+    "weighted_count": 18481.401,
+    "weighted_share": 0.0035269437,
+    "n": 148
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "161",
+    "weighted_count": 16773.6552,
+    "weighted_share": 0.0032010418,
+    "n": 497
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "184",
+    "weighted_count": 12464.8067,
+    "weighted_share": 0.0023787521,
+    "n": 172
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "292",
+    "weighted_count": 11828.9995,
+    "weighted_share": 0.0022574163,
+    "n": 104
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "012",
+    "weighted_count": 10422.5428,
+    "weighted_share": 0.0019890116,
+    "n": 79
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "223",
+    "weighted_count": 10279.8998,
+    "weighted_share": 0.00196179,
+    "n": 75
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "244",
+    "weighted_count": 9707.963,
+    "weighted_share": 0.001852643,
+    "n": 144
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "171",
+    "weighted_count": 9219.9884,
+    "weighted_share": 0.0017595192,
+    "n": 168
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "041",
+    "weighted_count": 7685.0523,
+    "weighted_share": 0.0014665959,
+    "n": 116
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "022",
+    "weighted_count": 7634.7811,
+    "weighted_share": 0.0014570023,
+    "n": 236
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "243",
+    "weighted_count": 7549.75,
+    "weighted_share": 0.0014407751,
+    "n": 101
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "183",
+    "weighted_count": 6711.1655,
+    "weighted_share": 0.0012807418,
+    "n": 91
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "121",
+    "weighted_count": 6133.3175,
+    "weighted_share": 0.0011704668,
+    "n": 208
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "011",
+    "weighted_count": 5594.5282,
+    "weighted_share": 0.0010676456,
+    "n": 157
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "141",
+    "weighted_count": 5559.9995,
+    "weighted_share": 0.0010610562,
+    "n": 159
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "251",
+    "weighted_count": 5284.8672,
+    "weighted_share": 0.0010085506,
+    "n": 116
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "131",
+    "weighted_count": 4763.4172,
+    "weighted_share": 0.0009090385,
+    "n": 254
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "341",
+    "weighted_count": 4304.4,
+    "weighted_share": 0.0008214408,
+    "n": 81
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "111",
+    "weighted_count": 3048.8749,
+    "weighted_share": 0.0005818396,
+    "n": 111
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "221",
+    "weighted_count": 2170.5004,
+    "weighted_share": 0.0004142128,
+    "n": 49
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "371",
+    "weighted_count": 2128.6258,
+    "weighted_share": 0.0004062215,
+    "n": 101
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "151",
+    "weighted_count": 1829.9535,
+    "weighted_share": 0.0003492237,
+    "n": 128
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "142",
+    "weighted_count": 1809.6183,
+    "weighted_share": 0.000345343,
+    "n": 53
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "351",
+    "weighted_count": 1351.1138,
+    "weighted_share": 0.0002578431,
+    "n": 88
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "301",
+    "weighted_count": 607.5,
+    "weighted_share": 0.0001159338,
+    "n": 43
+  },
+  {
+    "feature": "nss_region",
+    "group": "Remaining 99%",
+    "category": "311",
+    "weighted_count": 274.5009,
+    "weighted_share": 5.23851e-05,
+    "n": 27
+  },
+  {
+    "feature": "location_212",
+    "group": "Extreme 1%",
+    "category": "1",
+    "weighted_count": 256045.5088,
+    "weighted_share": 0.5618918777,
+    "n": 202
+  },
+  {
+    "feature": "location_212",
+    "group": "Extreme 1%",
+    "category": "2",
+    "weighted_count": 132053.8872,
+    "weighted_share": 0.2897922599,
+    "n": 116
+  },
+  {
+    "feature": "location_212",
+    "group": "Extreme 1%",
+    "category": "6",
+    "weighted_count": 51765.8551,
+    "weighted_share": 0.1136001708,
+    "n": 41
+  },
+  {
+    "feature": "location_212",
+    "group": "Extreme 1%",
+    "category": "3",
+    "weighted_count": 13196.1528,
+    "weighted_share": 0.0289589578,
+    "n": 10
+  },
+  {
+    "feature": "location_212",
+    "group": "Extreme 1%",
+    "category": "4",
+    "weighted_count": 2171.05,
+    "weighted_share": 0.0047643693,
+    "n": 4
+  },
+  {
+    "feature": "location_212",
+    "group": "Extreme 1%",
+    "category": "5",
+    "weighted_count": 452.2053,
+    "weighted_share": 0.0009923645,
+    "n": 4
+  },
+  {
+    "feature": "location_212",
+    "group": "Remaining 99%",
+    "category": "1",
+    "weighted_count": 2047771.4881,
+    "weighted_share": 0.3907915153,
+    "n": 12430
+  },
+  {
+    "feature": "location_212",
+    "group": "Remaining 99%",
+    "category": "2",
+    "weighted_count": 1999489.2569,
+    "weighted_share": 0.3815774568,
+    "n": 17668
+  },
+  {
+    "feature": "location_212",
+    "group": "Remaining 99%",
+    "category": "6",
+    "weighted_count": 856215.0453,
+    "weighted_share": 0.1633979069,
+    "n": 4843
+  },
+  {
+    "feature": "location_212",
+    "group": "Remaining 99%",
+    "category": "3",
+    "weighted_count": 133277.8301,
+    "weighted_share": 0.025434403,
+    "n": 906
+  },
+  {
+    "feature": "location_212",
+    "group": "Remaining 99%",
+    "category": "4",
+    "weighted_count": 103217.7204,
+    "weighted_share": 0.0196978079,
+    "n": 772
+  },
+  {
+    "feature": "location_212",
+    "group": "Remaining 99%",
+    "category": "5",
+    "weighted_count": 100089.9393,
+    "weighted_share": 0.0191009101,
+    "n": 639
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Extreme 1%",
+    "category": "1",
+    "weighted_count": 316707.3666,
+    "weighted_share": 0.6950143267,
+    "n": 245
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Extreme 1%",
+    "category": "2",
+    "weighted_count": 134346.7421,
+    "weighted_share": 0.2948239301,
+    "n": 119
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Extreme 1%",
+    "category": "5",
+    "weighted_count": 2321.7088,
+    "weighted_share": 0.00509499,
+    "n": 2
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Extreme 1%",
+    "category": "8",
+    "weighted_count": 1251.3999,
+    "weighted_share": 0.0027461971,
+    "n": 4
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Extreme 1%",
+    "category": "7",
+    "weighted_count": 659.794,
+    "weighted_share": 0.001447918,
+    "n": 3
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Extreme 1%",
+    "category": "6",
+    "weighted_count": 326.0049,
+    "weighted_share": 0.0007154178,
+    "n": 2
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Extreme 1%",
+    "category": "4",
+    "weighted_count": 71.6429,
+    "weighted_share": 0.0001572203,
+    "n": 2
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "1",
+    "weighted_count": 3838154.9792,
+    "weighted_share": 0.7324637583,
+    "n": 28033
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "2",
+    "weighted_count": 1340899.0773,
+    "weighted_share": 0.2558937779,
+    "n": 8306
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "5",
+    "weighted_count": 25364.9559,
+    "weighted_share": 0.0048405838,
+    "n": 268
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "7",
+    "weighted_count": 20149.5539,
+    "weighted_share": 0.0038452897,
+    "n": 434
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "4",
+    "weighted_count": 8533.9451,
+    "weighted_share": 0.0016285964,
+    "n": 109
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "8",
+    "weighted_count": 4916.5644,
+    "weighted_share": 0.0009382647,
+    "n": 67
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "6",
+    "weighted_count": 1831.3895,
+    "weighted_share": 0.0003494977,
+    "n": 40
+  },
+  {
+    "feature": "ownership_204",
+    "group": "Remaining 99%",
+    "category": "3",
+    "weighted_count": 210.8148,
+    "weighted_share": 4.02314e-05,
+    "n": 1
+  },
+  {
+    "feature": "education_205",
+    "group": "Extreme 1%",
+    "category": "3",
+    "weighted_count": 105045.6545,
+    "weighted_share": 0.2305226923,
+    "n": 102
+  },
+  {
+    "feature": "education_205",
+    "group": "Extreme 1%",
+    "category": "4",
+    "weighted_count": 95270.4853,
+    "weighted_share": 0.2090710832,
+    "n": 73
+  },
+  {
+    "feature": "education_205",
+    "group": "Extreme 1%",
+    "category": "5",
+    "weighted_count": 77988.0318,
+    "weighted_share": 0.1711447384,
+    "n": 52
+  },
+  {
+    "feature": "education_205",
+    "group": "Extreme 1%",
+    "category": "6",
+    "weighted_count": 74318.1872,
+    "weighted_share": 0.1630912643,
+    "n": 66
+  },
+  {
+    "feature": "education_205",
+    "group": "Extreme 1%",
+    "category": "2",
+    "weighted_count": 53673.2465,
+    "weighted_share": 0.1177859413,
+    "n": 43
+  },
+  {
+    "feature": "education_205",
+    "group": "Extreme 1%",
+    "category": "1",
+    "weighted_count": 47151.8551,
+    "weighted_share": 0.1034747476,
+    "n": 32
+  },
+  {
+    "feature": "education_205",
+    "group": "Extreme 1%",
+    "category": null,
+    "weighted_count": 2237.1988,
+    "weighted_share": 0.0049095328,
+    "n": 9
+  },
+  {
+    "feature": "education_205",
+    "group": "Remaining 99%",
+    "category": "3",
+    "weighted_count": 1417655.9877,
+    "weighted_share": 0.2705418719,
+    "n": 9698
+  },
+  {
+    "feature": "education_205",
+    "group": "Remaining 99%",
+    "category": "4",
+    "weighted_count": 1336404.0458,
+    "weighted_share": 0.2550359575,
+    "n": 9390
+  },
+  {
+    "feature": "education_205",
+    "group": "Remaining 99%",
+    "category": "6",
+    "weighted_count": 815839.779,
+    "weighted_share": 0.1556927935,
+    "n": 6561
+  },
+  {
+    "feature": "education_205",
+    "group": "Remaining 99%",
+    "category": "5",
+    "weighted_count": 776506.3753,
+    "weighted_share": 0.1481865066,
+    "n": 6093
+  },
+  {
+    "feature": "education_205",
+    "group": "Remaining 99%",
+    "category": "2",
+    "weighted_count": 572536.1339,
+    "weighted_share": 0.1092613432,
+    "n": 3259
+  },
+  {
+    "feature": "education_205",
+    "group": "Remaining 99%",
+    "category": "1",
+    "weighted_count": 294221.4506,
+    "weighted_share": 0.0561484752,
+    "n": 1716
+  },
+  {
+    "feature": "education_205",
+    "group": "Remaining 99%",
+    "category": null,
+    "weighted_count": 26897.5078,
+    "weighted_share": 0.0051330521,
+    "n": 541
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Extreme 1%",
+    "category": "3",
+    "weighted_count": 218482.3024,
+    "weighted_share": 0.47945942,
+    "n": 204
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Extreme 1%",
+    "category": "4",
+    "weighted_count": 141386.4493,
+    "weighted_share": 0.3102725678,
+    "n": 89
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Extreme 1%",
+    "category": "2",
+    "weighted_count": 75152.7253,
+    "weighted_share": 0.1649226582,
+    "n": 61
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Extreme 1%",
+    "category": "1",
+    "weighted_count": 18425.9834,
+    "weighted_share": 0.0404358212,
+    "n": 14
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Extreme 1%",
+    "category": null,
+    "weighted_count": 2237.1988,
+    "weighted_share": 0.0049095328,
+    "n": 9
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Remaining 99%",
+    "category": "3",
+    "weighted_count": 2698150.4792,
+    "weighted_share": 0.5149081919,
+    "n": 19144
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Remaining 99%",
+    "category": "4",
+    "weighted_count": 1628109.1501,
+    "weighted_share": 0.3107042195,
+    "n": 11393
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Remaining 99%",
+    "category": "2",
+    "weighted_count": 690955.646,
+    "weighted_share": 0.1318602224,
+    "n": 4179
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Remaining 99%",
+    "category": "1",
+    "weighted_count": 182099.0265,
+    "weighted_share": 0.0347513162,
+    "n": 1885
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Remaining 99%",
+    "category": null,
+    "weighted_count": 26897.5078,
+    "weighted_share": 0.0051330521,
+    "n": 541
+  },
+  {
+    "feature": "social_group_207",
+    "group": "Remaining 99%",
+    "category": "9",
+    "weighted_count": 13849.4705,
+    "weighted_share": 0.0026429978,
+    "n": 116
+  },
+  {
+    "feature": "est_type",
+    "group": "Extreme 1%",
+    "category": "OAE",
+    "weighted_count": 421213.1738,
+    "weighted_share": 0.9243523241,
+    "n": 344
+  },
+  {
+    "feature": "est_type",
+    "group": "Extreme 1%",
+    "category": "HWE",
+    "weighted_count": 34471.4854,
+    "weighted_share": 0.0756476759,
+    "n": 33
+  },
+  {
+    "feature": "est_type",
+    "group": "Remaining 99%",
+    "category": "OAE",
+    "weighted_count": 4567273.9606,
+    "weighted_share": 0.8716069749,
+    "n": 28880
+  },
+  {
+    "feature": "est_type",
+    "group": "Remaining 99%",
+    "category": "HWE",
+    "weighted_count": 672787.3195,
+    "weighted_share": 0.1283930251,
+    "n": 8378
+  },
+  {
+    "feature": "registered",
+    "group": "Extreme 1%",
+    "category": "0.0",
+    "weighted_count": 332205.3155,
+    "weighted_share": 0.7290245761,
+    "n": 274
+  },
+  {
+    "feature": "registered",
+    "group": "Extreme 1%",
+    "category": "1.0",
+    "weighted_count": 123479.3437,
+    "weighted_share": 0.2709754239,
+    "n": 103
+  },
+  {
+    "feature": "registered",
+    "group": "Remaining 99%",
+    "category": "0.0",
+    "weighted_count": 3394936.5203,
+    "weighted_share": 0.6478810722,
+    "n": 21646
+  },
+  {
+    "feature": "registered",
+    "group": "Remaining 99%",
+    "category": "1.0",
+    "weighted_count": 1845124.7598,
+    "weighted_share": 0.3521189278,
+    "n": 15612
+  },
+  {
+    "feature": "franchisee",
+    "group": "Extreme 1%",
+    "category": "0.0",
+    "weighted_count": 455684.6592,
+    "weighted_share": 1.0,
+    "n": 377
+  },
+  {
+    "feature": "franchisee",
+    "group": "Remaining 99%",
+    "category": "0.0",
+    "weighted_count": 5230070.8648,
+    "weighted_share": 0.9980934545,
+    "n": 37177
+  },
+  {
+    "feature": "franchisee",
+    "group": "Remaining 99%",
+    "category": "1.0",
+    "weighted_count": 9990.4153,
+    "weighted_share": 0.0019065455,
+    "n": 81
+  },
+  {
+    "feature": "tech_course",
+    "group": "Extreme 1%",
+    "category": "0.0",
+    "weighted_count": 404714.7086,
+    "weighted_share": 0.8881464417,
+    "n": 325
+  },
+  {
+    "feature": "tech_course",
+    "group": "Extreme 1%",
+    "category": "1.0",
+    "weighted_count": 48732.7518,
+    "weighted_share": 0.1069440255,
+    "n": 43
+  },
+  {
+    "feature": "tech_course",
+    "group": "Extreme 1%",
+    "category": "__MISSING__",
+    "weighted_count": 2237.1988,
+    "weighted_share": 0.0049095328,
+    "n": 9
+  },
+  {
+    "feature": "tech_course",
+    "group": "Remaining 99%",
+    "category": "0.0",
+    "weighted_count": 4739515.015,
+    "weighted_share": 0.9044770207,
+    "n": 32882
+  },
+  {
+    "feature": "tech_course",
+    "group": "Remaining 99%",
+    "category": "1.0",
+    "weighted_count": 473648.7573,
+    "weighted_share": 0.0903899271,
+    "n": 3835
+  },
+  {
+    "feature": "tech_course",
+    "group": "Remaining 99%",
+    "category": "__MISSING__",
+    "weighted_count": 26897.5078,
+    "weighted_share": 0.0051330521,
+    "n": 541
+  },
+  {
+    "feature": "bank_account_211",
+    "group": "Extreme 1%",
+    "category": "1",
+    "weighted_count": 319059.3072,
+    "weighted_share": 0.7001756604,
+    "n": 239
+  },
+  {
+    "feature": "bank_account_211",
+    "group": "Extreme 1%",
+    "category": "3",
+    "weighted_count": 111101.7901,
+    "weighted_share": 0.2438128821,
+    "n": 111
+  },
+  {
+    "feature": "bank_account_211",
+    "group": "Extreme 1%",
+    "category": "2",
+    "weighted_count": 25523.5619,
+    "weighted_share": 0.0560114575,
+    "n": 27
+  },
+  {
+    "feature": "bank_account_211",
+    "group": "Remaining 99%",
+    "category": "1",
+    "weighted_count": 3629873.0622,
+    "weighted_share": 0.6927157657,
+    "n": 26086
+  },
+  {
+    "feature": "bank_account_211",
+    "group": "Remaining 99%",
+    "category": "3",
+    "weighted_count": 1329852.1918,
+    "weighted_share": 0.2537856183,
+    "n": 8457
+  },
+  {
+    "feature": "bank_account_211",
+    "group": "Remaining 99%",
+    "category": "2",
+    "weighted_count": 280336.0261,
+    "weighted_share": 0.053498616,
+    "n": 2715
+  },
+  {
+    "feature": "uses_computer",
+    "group": "Extreme 1%",
+    "category": "0.0",
+    "weighted_count": 442629.2224,
+    "weighted_share": 0.9713498435,
+    "n": 357
+  },
+  {
+    "feature": "uses_computer",
+    "group": "Extreme 1%",
+    "category": "1.0",
+    "weighted_count": 13055.4368,
+    "weighted_share": 0.0286501565,
+    "n": 20
+  },
+  {
+    "feature": "uses_computer",
+    "group": "Remaining 99%",
+    "category": "0.0",
+    "weighted_count": 4961155.9632,
+    "weighted_share": 0.9467744169,
+    "n": 34123
+  },
+  {
+    "feature": "uses_computer",
+    "group": "Remaining 99%",
+    "category": "1.0",
+    "weighted_count": 278905.3169,
+    "weighted_share": 0.0532255831,
+    "n": 3135
+  },
+  {
+    "feature": "uses_internet",
+    "group": "Extreme 1%",
+    "category": "0.0",
+    "weighted_count": 355026.4913,
+    "weighted_share": 0.7791056471,
+    "n": 288
+  },
+  {
+    "feature": "uses_internet",
+    "group": "Extreme 1%",
+    "category": "1.0",
+    "weighted_count": 100658.1679,
+    "weighted_share": 0.2208943529,
+    "n": 89
+  },
+  {
+    "feature": "uses_internet",
+    "group": "Remaining 99%",
+    "category": "0.0",
+    "weighted_count": 3803175.915,
+    "weighted_share": 0.7257884425,
+    "n": 24928
+  },
+  {
+    "feature": "uses_internet",
+    "group": "Remaining 99%",
+    "category": "1.0",
+    "weighted_count": 1436885.3651,
+    "weighted_share": 0.2742115575,
+    "n": 12330
+  }
+]

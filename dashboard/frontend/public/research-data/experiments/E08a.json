@@ -1,0 +1,43 @@
+{
+  "id": "E08a",
+  "path": "experiments/E08_robustness_subgroups/E08a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E08a",
+    "name": "Subgroup robustness",
+    "question": "Does accuracy hold across subgroups?",
+    "stage": "13",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T11:19:27+00:00",
+    "model": "reference",
+    "validation": "train -> val; transfer rural<->urban",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E08a: Subgroup robustness\n\n**Question.** Does accuracy hold across subgroups?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** overall val wRMSE=0.6399; subgroup wRMSE range 0.345-3.645\n\n**Observation (code-level, not a substantive finding):** Subgroup table and cross-sector transfer recorded.\n\n**Limitations:** Subgroups with n<200 omitted. Region-level results are noisy; no multiplicity correction; descriptive.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "subgroup_metrics",
+      "file": "research-data/experiments/E08a/subgroup_metrics.json",
+      "rows": 94,
+      "columns": [
+        "dimension",
+        "level",
+        "n",
+        "wmean_residual",
+        "MAE",
+        "RMSE",
+        "MedAE",
+        "R2",
+        "wMAE",
+        "wRMSE",
+        "wR2",
+        "wMedAE"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

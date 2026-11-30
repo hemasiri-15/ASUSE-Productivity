@@ -1,0 +1,24 @@
+{
+  "id": "E01a",
+  "path": "experiments/E01_baselines/E01a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E01a",
+    "name": "Baselines",
+    "question": "How much do trivial and group-mean predictors explain?",
+    "stage": "05",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T07:37:51+00:00",
+    "model": "mean / group-mean / small ridge",
+    "validation": "train -> val (PSU-grouped)",
+    "features": "group keys only",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E01a: Baselines\n\n**Question.** How much do trivial and group-mean predictors explain?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** best baseline val wRMSE=0.8818\n\n**Observation (code-level, not a substantive finding):** Baseline benchmarks recorded (see baselines.csv).\n\n**Limitations:** Validation only; no CIs here.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [],
+  "evidence_class": "real_asuse_experiment"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "spec": "all",
+    "n_features": 41,
+    "val_wRMSE": 0.6399,
+    "delta_vs_all": null,
+    "delta_lo": null,
+    "delta_hi": null
+  },
+  {
+    "spec": "drop_establishment",
+    "n_features": 11,
+    "val_wRMSE": 0.7463,
+    "delta_vs_all": 0.1064,
+    "delta_lo": 0.0953,
+    "delta_hi": 0.1168
+  },
+  {
+    "spec": "only_establishment",
+    "n_features": 30,
+    "val_wRMSE": 0.7039,
+    "delta_vs_all": 0.064,
+    "delta_lo": 0.0572,
+    "delta_hi": 0.0712
+  },
+  {
+    "spec": "drop_workforce",
+    "n_features": 39,
+    "val_wRMSE": 0.6598,
+    "delta_vs_all": 0.0199,
+    "delta_lo": 0.0165,
+    "delta_hi": 0.0232
+  },
+  {
+    "spec": "only_workforce",
+    "n_features": 2,
+    "val_wRMSE": 0.8642,
+    "delta_vs_all": 0.2243,
+    "delta_lo": 0.2036,
+    "delta_hi": 0.2451
+  },
+  {
+    "spec": "drop_finance",
+    "n_features": 38,
+    "val_wRMSE": 0.6431,
+    "delta_vs_all": 0.0032,
+    "delta_lo": 0.0019,
+    "delta_hi": 0.0045
+  },
+  {
+    "spec": "only_finance",
+    "n_features": 3,
+    "val_wRMSE": 0.9379,
+    "delta_vs_all": 0.298,
+    "delta_lo": 0.2736,
+    "delta_hi": 0.3215
+  },
+  {
+    "spec": "drop_capital",
+    "n_features": 38,
+    "val_wRMSE": 0.6751,
+    "delta_vs_all": 0.0352,
+    "delta_lo": 0.0306,
+    "delta_hi": 0.0405
+  },
+  {
+    "spec": "only_capital",
+    "n_features": 3,
+    "val_wRMSE": 0.8198,
+    "delta_vs_all": 0.1799,
+    "delta_lo": 0.1639,
+    "delta_hi": 0.1939
+  },
+  {
+    "spec": "drop_ict",
+    "n_features": 38,
+    "val_wRMSE": 0.6409,
+    "delta_vs_all": 0.001,
+    "delta_lo": -0.0003,
+    "delta_hi": 0.0023
+  },
+  {
+    "spec": "only_ict",
+    "n_features": 3,
+    "val_wRMSE": 0.9343,
+    "delta_vs_all": 0.2944,
+    "delta_lo": 0.2701,
+    "delta_hi": 0.3172
+  },
+  {
+    "spec": "cumulative_establishment",
+    "n_features": 30,
+    "val_wRMSE": 0.7039,
+    "delta_vs_all": 0.064,
+    "delta_lo": 0.0572,
+    "delta_hi": 0.0712
+  },
+  {
+    "spec": "cumulative_establishment+workforce",
+    "n_features": 32,
+    "val_wRMSE": 0.6852,
+    "delta_vs_all": 0.0453,
+    "delta_lo": 0.04,
+    "delta_hi": 0.0511
+  },
+  {
+    "spec": "cumulative_establishment+workforce+finance",
+    "n_features": 35,
+    "val_wRMSE": 0.6775,
+    "delta_vs_all": 0.0377,
+    "delta_lo": 0.0324,
+    "delta_hi": 0.0428
+  },
+  {
+    "spec": "cumulative_establishment+workforce+finance+capital",
+    "n_features": 38,
+    "val_wRMSE": 0.6409,
+    "delta_vs_all": 0.001,
+    "delta_lo": -0.0003,
+    "delta_hi": 0.0023
+  }
+]

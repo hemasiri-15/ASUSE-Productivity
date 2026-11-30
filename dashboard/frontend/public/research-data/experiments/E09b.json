@@ -1,0 +1,69 @@
+{
+  "id": "E09b",
+  "path": "experiments/E09_explainability/E09b",
+  "completed": true,
+  "config": {
+    "experiment_id": "E09b",
+    "name": "Explainability stability and subgroup explanations",
+    "question": "Are the explanations stable across seeds/folds and different across rural-urban and sectors?",
+    "stage": "E09b",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T12:14:45+00:00",
+    "model": "reference",
+    "validation": "permutation on val",
+    "hypothesis": "Group-level importance rankings are stable; capital and establishment groups dominate in every sector, ICT ranks lower.",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E09b: Explainability stability and subgroup explanations\n\n**Question.** Are the explanations stable across seeds/folds and different across rural-urban and sectors?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** mean pairwise Spearman of group importance = 0.967 (n_groups=5); TreeSHAP on XGBoost (not the reference model), <=2000 rows\n\n**Observation (code-level, not a substantive finding):** Explanations descriptive; sampled row ids and seed saved in sample_rows.csv.\n\n**Limitations:** Explanation sample is a random subset of validation rows, not the population; with only five groups rank correlations are coarse; permutation importance is biased for correlated features; ALE/ICE descriptive; SHAP (if run) explains the XGBoost model. Not causal.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "importance_rank_correlation",
+      "file": "research-data/experiments/E09b/importance_rank_correlation.json",
+      "rows": 6,
+      "columns": [
+        "index",
+        "seed1",
+        "seed2",
+        "seed3",
+        "fold0",
+        "fold1",
+        "fold2"
+      ]
+    },
+    {
+      "name": "importance_stability",
+      "file": "research-data/experiments/E09b/importance_stability.json",
+      "rows": 5,
+      "columns": [
+        "group",
+        "seed1",
+        "seed2",
+        "seed3",
+        "fold0",
+        "fold1",
+        "fold2"
+      ]
+    },
+    {
+      "name": "subgroup_importance",
+      "file": "research-data/experiments/E09b/subgroup_importance.json",
+      "rows": 25,
+      "columns": [
+        "group",
+        "n_cols",
+        "importance",
+        "sd",
+        "base",
+        "metric",
+        "dimension",
+        "level",
+        "n"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

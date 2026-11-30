@@ -1,0 +1,58 @@
+[
+  {
+    "term": "const",
+    "coef": 7.7067,
+    "se_psu_cluster_robust": 0.0837,
+    "ci_lo": 7.5427,
+    "ci_hi": 7.8706,
+    "label": "WLS, PSU-cluster-robust SE; NOT design-based; association not causal"
+  },
+  {
+    "term": "urban",
+    "coef": 0.3419,
+    "se_psu_cluster_robust": 0.013,
+    "ci_lo": 0.3164,
+    "ci_hi": 0.3673,
+    "label": "WLS, PSU-cluster-robust SE; NOT design-based; association not causal"
+  },
+  {
+    "term": "trade",
+    "coef": 0.2442,
+    "se_psu_cluster_robust": 0.0165,
+    "ci_lo": 0.2118,
+    "ci_hi": 0.2767,
+    "label": "WLS, PSU-cluster-robust SE; NOT design-based; association not causal"
+  },
+  {
+    "term": "other_services",
+    "coef": 0.1812,
+    "se_psu_cluster_robust": 0.014,
+    "ci_lo": 0.1537,
+    "ci_hi": 0.2088,
+    "label": "WLS, PSU-cluster-robust SE; NOT design-based; association not causal"
+  },
+  {
+    "term": "asinh_assets_owned",
+    "coef": 0.1056,
+    "se_psu_cluster_robust": 0.0044,
+    "ci_lo": 0.0969,
+    "ci_hi": 0.1142,
+    "label": "WLS, PSU-cluster-robust SE; NOT design-based; association not causal"
+  },
+  {
+    "term": "female_worker_share",
+    "coef": -0.9029,
+    "se_psu_cluster_robust": 0.0132,
+    "ci_lo": -0.9288,
+    "ci_hi": -0.8771,
+    "label": "WLS, PSU-cluster-robust SE; NOT design-based; association not causal"
+  },
+  {
+    "term": "log_years",
+    "coef": 0.4054,
+    "se_psu_cluster_robust": 0.0322,
+    "ci_lo": 0.3423,
+    "ci_hi": 0.4685,
+    "label": "WLS, PSU-cluster-robust SE; NOT design-based; association not causal"
+  }
+]

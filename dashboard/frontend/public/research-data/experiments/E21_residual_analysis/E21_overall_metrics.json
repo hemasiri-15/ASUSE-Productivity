@@ -1,0 +1,26 @@
+[
+  {
+    "Unnamed: 0": "n",
+    "value": 37635.0
+  },
+  {
+    "Unnamed: 0": "wRMSE",
+    "value": 0.6678055424
+  },
+  {
+    "Unnamed: 0": "wMAE",
+    "value": 0.4212545773
+  },
+  {
+    "Unnamed: 0": "mean_residual",
+    "value": -0.0049561059
+  },
+  {
+    "Unnamed: 0": "weighted_mean_residual",
+    "value": -0.0025250521
+  },
+  {
+    "Unnamed: 0": "weighted_R2",
+    "value": 0.5309921353
+  }
+]

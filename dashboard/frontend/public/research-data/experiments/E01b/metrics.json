@@ -1,0 +1,68 @@
+[
+  {
+    "baseline": "train median",
+    "val_MAE": 0.6711360567,
+    "val_RMSE": 0.9653040911,
+    "val_MedAE": 0.5087247809,
+    "val_R2": -0.0261206128,
+    "val_wMAE": 0.7312372843,
+    "val_wRMSE": 1.023492259,
+    "val_wR2": -0.0799836689,
+    "val_wMedAE": 0.5534508166
+  },
+  {
+    "baseline": "weighted median",
+    "val_MAE": 0.6804641388,
+    "val_RMSE": 0.9530907654,
+    "val_MedAE": 0.5479614078,
+    "val_R2": -0.0003192847,
+    "val_wMAE": 0.7233114312,
+    "val_wRMSE": 0.9949832072,
+    "val_wR2": -0.0206564063,
+    "val_wMedAE": 0.5832302353
+  },
+  {
+    "baseline": "unweighted group mean: broad_activity",
+    "val_MAE": 0.67269516,
+    "val_RMSE": 0.9407763878,
+    "val_MedAE": 0.5431251719,
+    "val_R2": 0.0253629076,
+    "val_wMAE": 0.6971004496,
+    "val_wRMSE": 0.9614978875,
+    "val_wR2": 0.0468862552,
+    "val_wMedAE": 0.5622336363
+  },
+  {
+    "baseline": "unweighted group mean: rural_urban",
+    "val_MAE": 0.6797399858,
+    "val_RMSE": 0.947553272,
+    "val_MedAE": 0.5490430909,
+    "val_R2": 0.0112707337,
+    "val_wMAE": 0.7102873833,
+    "val_wRMSE": 0.9778915378,
+    "val_wR2": 0.0141077795,
+    "val_wMedAE": 0.5705136174
+  },
+  {
+    "baseline": "unweighted group mean: broad_activityxrural_urban",
+    "val_MAE": 0.6687227385,
+    "val_RMSE": 0.9352483048,
+    "val_MedAE": 0.5412993804,
+    "val_R2": 0.0367833579,
+    "val_wMAE": 0.6817009297,
+    "val_wRMSE": 0.9460282425,
+    "val_wR2": 0.0773090358,
+    "val_wMedAE": 0.5472776131
+  },
+  {
+    "baseline": "simple OLS on asinh_assets_owned",
+    "val_MAE": 0.6635853043,
+    "val_RMSE": 0.9269248309,
+    "val_MedAE": 0.5394520425,
+    "val_R2": 0.0538518359,
+    "val_wMAE": 0.7010550952,
+    "val_wRMSE": 0.9592560348,
+    "val_wR2": 0.0513256817,
+    "val_wMedAE": 0.5727698239
+  }
+]

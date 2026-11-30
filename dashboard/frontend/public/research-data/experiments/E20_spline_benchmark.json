@@ -1,0 +1,44 @@
+{
+  "id": "E20_spline_benchmark",
+  "path": "experiments/E20_spline_benchmark",
+  "completed": true,
+  "config": null,
+  "metrics": null,
+  "interpretation": null,
+  "aggregate_tables": [
+    {
+      "name": "E20_spline_metrics",
+      "file": "research-data/experiments/E20_spline_benchmark/E20_spline_metrics.json",
+      "rows": 1,
+      "columns": [
+        "family",
+        "weighted_fit",
+        "weights_applied",
+        "n_train_used",
+        "n_val",
+        "fit_seconds",
+        "train_MAE",
+        "train_RMSE",
+        "train_MedAE",
+        "train_R2",
+        "train_wMAE",
+        "train_wRMSE",
+        "train_wR2",
+        "train_wMedAE",
+        "val_MAE",
+        "val_RMSE",
+        "val_MedAE",
+        "val_R2",
+        "val_wMAE",
+        "val_wRMSE",
+        "val_wR2",
+        "val_wMedAE",
+        "gap_RMSE_val_minus_train",
+        "model",
+        "alpha",
+        "elapsed_total_seconds"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

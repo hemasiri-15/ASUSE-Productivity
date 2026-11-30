@@ -1,0 +1,101 @@
+{
+  "id": "E17a",
+  "path": "experiments/E17_uncertainty/E17a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E17a",
+    "name": "Prediction intervals",
+    "question": "Do quantile/conformal intervals attain nominal coverage on unseen PSUs and subgroups?",
+    "stage": "E17a",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T11:46:01+00:00",
+    "model": "hgb quantile, split conformal, CQR",
+    "validation": "train -> val calibration half -> val evaluation half (PSU-disjoint)",
+    "hypothesis": "Unadjusted quantile intervals under-cover on new PSUs; conformal/CQR calibration restores near-nominal marginal coverage but not necessarily subgroup-conditional coverage.",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": [
+    {
+      "method": "HGB quantile (uncalibrated)",
+      "nominal": 0.9,
+      "coverage": 0.8716693530734484,
+      "mean_width": 1.57125447547433,
+      "w_coverage": 0.8609778305211409,
+      "w_mean_width": 1.5704336272139723,
+      "pinball_lo": 0.0699230533851579,
+      "pinball_hi": 0.054460948706878225
+    },
+    {
+      "method": "split conformal (abs residual)",
+      "nominal": 0.9,
+      "coverage": 0.9005034525301973,
+      "mean_width": 1.7108512467409582,
+      "w_coverage": 0.8977206332637732,
+      "w_mean_width": 1.7108512467409582,
+      "pinball_lo": 0.0699230533851579,
+      "pinball_hi": 0.054460948706878225
+    },
+    {
+      "method": "CQR",
+      "nominal": 0.9,
+      "coverage": 0.9017770083378107,
+      "mean_width": 1.7081703652637157,
+      "w_coverage": 0.8985330090276525,
+      "w_mean_width": 1.7073495170033581,
+      "pinball_lo": 0.0699230533851579,
+      "pinball_hi": 0.054460948706878225
+    }
+  ],
+  "interpretation": "# E17a: Prediction intervals\n\n**Question.** Do quantile/conformal intervals attain nominal coverage on unseen PSUs and subgroups?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** HGB quantile (unca: cov=0.872, w=1.57; split conformal (a: cov=0.901, w=1.71; CQR: cov=0.902, w=1.71\n\n**Observation (code-level, not a substantive finding):** Coverage evaluated on PSU-held-out evaluation half; nominal 90%.\n\n**Limitations:** Conformal assumes exchangeability between calibration and evaluation; PSU clustering and weights break this partially (halves are PSU-disjoint, which helps). Coverage is marginal, not guaranteed per subgroup. Halves are small relative to the checkpoint; intervals have sampling noise. Not a design-based interval.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [
+    {
+      "name": "interval_by_group",
+      "file": "research-data/experiments/E17a/interval_by_group.json",
+      "rows": 15,
+      "columns": [
+        "method",
+        "dimension",
+        "level",
+        "n",
+        "coverage",
+        "mean_width",
+        "w_coverage",
+        "w_mean_width"
+      ]
+    },
+    {
+      "name": "interval_summary",
+      "file": "research-data/experiments/E17a/interval_summary.json",
+      "rows": 3,
+      "columns": [
+        "method",
+        "nominal",
+        "coverage",
+        "mean_width",
+        "w_coverage",
+        "w_mean_width",
+        "pinball_lo",
+        "pinball_hi"
+      ]
+    },
+    {
+      "name": "metrics",
+      "file": "research-data/experiments/E17a/metrics.json",
+      "rows": 3,
+      "columns": [
+        "method",
+        "nominal",
+        "coverage",
+        "mean_width",
+        "w_coverage",
+        "w_mean_width",
+        "pinball_lo",
+        "pinball_hi"
+      ]
+    }
+  ],
+  "evidence_class": "real_asuse_experiment"
+}

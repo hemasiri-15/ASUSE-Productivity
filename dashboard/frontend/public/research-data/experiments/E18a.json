@@ -1,0 +1,24 @@
+{
+  "id": "E18a",
+  "path": "experiments/E18_association_analysis/E18a",
+  "completed": true,
+  "config": {
+    "experiment_id": "E18a",
+    "name": "Association analysis (survey-weighted, separate from prediction)",
+    "question": "How do productivity levels/associations vary by group, with PSU-clustered uncertainty?",
+    "stage": "E18a",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T12:27:22+00:00",
+    "model": "weighted descriptives; WLS with PSU-cluster-robust SE",
+    "validation": "not predictive; dev data only",
+    "hypothesis": "Urban, higher-capital and ICT-using establishments have higher weighted mean productivity; associations shrink after adjustment.",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# E18a: Association analysis (survey-weighted, separate from prediction)\n\n**Question.** How do productivity levels/associations vary by group, with PSU-clustered uncertainty?\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** descriptives for 18 groups; WLS n=399789\n\n**Observation (code-level, not a substantive finding):** Association results only; coefficients are not effects.\n\n**Limitations:** No strata/FSU-based variance estimator; cluster-robust SEs ignore stratification and finite-population corrections; complete-case on covariates in the WLS; ICT excluded from WLS because of structural missingness; weights used as analytic weights.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [],
+  "evidence_class": "real_asuse_experiment"
+}

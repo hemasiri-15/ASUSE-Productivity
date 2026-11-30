@@ -1,0 +1,23 @@
+{
+  "id": "FIN01",
+  "path": "experiments/F00_final_test/FIN01",
+  "completed": true,
+  "config": {
+    "experiment_id": "FIN01",
+    "name": "Final test evaluation",
+    "question": "Out-of-sample performance on untouched PSUs",
+    "stage": "17",
+    "code_version": "v5.0",
+    "quick_mode": false,
+    "started_utc": "2026-11-29T12:55:29+00:00",
+    "model": "frozen",
+    "validation": "refit on train+val; scored once on test PSUs",
+    "seed": 42,
+    "psu_variable": "psu_id",
+    "checkpoint_hash": "83fdbec8adee9300"
+  },
+  "metrics": null,
+  "interpretation": "# FIN01: Final test evaluation\n\n**Question.** Out-of-sample performance on untouched PSUs\n\n**Status.** Completed\n\n**Result summary (auto-generated from the saved outputs):** test wRMSE=0.6344 [0.6032,0.6660] (test_* metrics)\n\n**Observation (code-level, not a substantive finding):** Single test evaluation; no model changes allowed afterwards.\n\n**Limitations:** Intervals are PSU-cluster bootstrap, not design-based. Predictive performance only; no causal claim.\n\n_Researcher interpretation: TO BE WRITTEN after inspecting the real-data outputs. Do not treat the lines above as conclusions._\n",
+  "aggregate_tables": [],
+  "evidence_class": "final_test_record"
+}
