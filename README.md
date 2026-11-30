@@ -203,7 +203,7 @@ Responsibilities:
 
 ### Notebook 2 — Experiments and model evaluation
 
-**File:** `02_ASUSE_Productivity_Experiments_and_Model_Evaluation.ipynb`
+**File:** [Open in Google Colab](https://colab.research.google.com/drive/19v6xEsPhWcAO7lxSsj7bnAsmZNBA_6Cf?usp=sharing)
 
 Responsibilities:
 
@@ -517,7 +517,7 @@ The table below reflects the current project record. “Implemented/documented�
 Add the two shareable Colab URLs below once notebook sharing permissions are set to the intended audience.
 
 - **Notebook 1 — Data Engineering and Dataset Construction:** - [Open in Google Colab](https://colab.research.google.com/drive/1VnOe-m52gsfXlSbrYPh1Z32gPHTZbCh3?usp=sharing)
-- **Notebook 2 — Productivity Experiments and Model Evaluation:** `PASTE_COLAB_NOTEBOOK_2_LINK_HERE`
+- **Notebook 2 — Productivity Experiments and Model Evaluation:** [Open in Google Colab](https://colab.research.google.com/drive/19v6xEsPhWcAO7lxSsj7bnAsmZNBA_6Cf?usp=sharing)
 
 ### Dataset and documentation
 
