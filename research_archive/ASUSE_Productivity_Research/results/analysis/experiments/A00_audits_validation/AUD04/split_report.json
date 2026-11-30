@@ -1,0 +1,20 @@
+{
+  "train": {
+    "rows": 303066,
+    "psus": 9950,
+    "mean_y": 9.701254805270777,
+    "wmean_y": 9.567164283614026,
+    "urban_share": 0.4823305814575043
+  },
+  "val": {
+    "rows": 100500,
+    "psus": 3317,
+    "mean_y": 9.701334448959043,
+    "wmean_y": 9.576814197803657,
+    "urban_share": 0.47853731343283584
+  },
+  "test": {
+    "psus": 3317,
+    "note": "test rows deliberately not loaded here"
+  }
+}

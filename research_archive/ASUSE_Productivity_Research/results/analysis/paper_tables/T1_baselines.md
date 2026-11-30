@@ -1,0 +1,10 @@
+| baseline                                        | note                                   |   val_MAE |   val_RMSE |   val_MedAE |   val_R2 |   val_wMAE |   val_wRMSE |   val_wR2 |   val_wMedAE |
+|:------------------------------------------------|:---------------------------------------|----------:|-----------:|------------:|---------:|-----------:|------------:|----------:|-------------:|
+| train unweighted mean                           | nan                                    |    0.6829 |     0.9529 |      0.5529 |  -0.0000 |     0.7235 |      0.9927 |   -0.0160 |       0.5885 |
+| train weighted mean                             | nan                                    |    0.7113 |     0.9623 |      0.6027 |  -0.0198 |     0.7343 |      0.9849 |   -0.0001 |       0.6172 |
+| weighted group mean: rural_urban                | unseen groups -> overall weighted mean |    0.7168 |     0.9654 |      0.6091 |  -0.0263 |     0.7169 |      0.9648 |    0.0404 |       0.5989 |
+| weighted group mean: broad_activity             | unseen groups -> overall weighted mean |    0.7009 |     0.9594 |      0.5780 |  -0.0136 |     0.6948 |      0.9484 |    0.0727 |       0.5691 |
+| weighted group mean: broad_activityxrural_urban | unseen groups -> overall weighted mean |    0.7008 |     0.9572 |      0.5778 |  -0.0090 |     0.6761 |      0.9276 |    0.1129 |       0.5485 |
+| weighted group mean: nic2                       | unseen groups -> overall weighted mean |    0.6208 |     0.8880 |      0.4831 |   0.1317 |     0.6230 |      0.8818 |    0.1983 |       0.4833 |
+| weighted group mean: nss_region                 | unseen groups -> overall weighted mean |    0.6770 |     0.9319 |      0.5603 |   0.0436 |     0.7052 |      0.9550 |    0.0597 |       0.5834 |
+| ridge on rural_urban + broad_activity           | nan                                    |    0.7057 |     0.9592 |      0.5873 |  -0.0131 |     0.6826 |      0.9320 |    0.1044 |       0.5607 |

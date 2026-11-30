@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/ASUSE_Productivity_Research/code/asuse_helpers.py", line 214, in experiment
+    yield ex
+  File "/tmp/ipykernel_542/43455023.py", line 29, in <cell line: 0>
+    e2.log("working..."); raise RuntimeError("SIMULATED INTERRUPTION")
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: SIMULATED INTERRUPTION

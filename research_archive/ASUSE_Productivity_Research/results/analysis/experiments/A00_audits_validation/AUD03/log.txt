@@ -1,0 +1,30 @@
+[2026-11-29T07:35:36+00:00] {
+ "rows_total": 523775,
+ "rows_primary": 504304,
+ "unique_psu": 16584,
+ "target_missing": 0,
+ "target_nonfinite": 0,
+ "weight_missing": 0,
+ "weight_le_zero": 0,
+ "kish_ess": 82685.91770661797,
+ "kish_ratio": 0.1639604637413504,
+ "psu_size": {
+  "min": 1,
+  "median": 33.0,
+  "max": 207,
+  "singletons": 91
+ },
+ "weighted_mean": 9.576055773379077,
+ "unweighted_mean": 9.700671176081244,
+ "expected_from_EDA01": {
+  "rows": 504304,
+  "psus": 16584,
+  "weighted_mean": 9.576056,
+  "unweighted_mean": 9.700671
+ },
+ "matches_EDA01_counts": true,
+ "notes": [
+  "Kish ESS is a weight-dispersion diagnostic, not a design-based effective sample size.",
+  "Weights are not trimmed anywhere in primary analyses."
+ ]
+}

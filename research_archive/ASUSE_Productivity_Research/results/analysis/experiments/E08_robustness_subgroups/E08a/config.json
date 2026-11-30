@@ -1,0 +1,14 @@
+{
+  "experiment_id": "E08a",
+  "name": "Subgroup robustness",
+  "question": "Does accuracy hold across subgroups?",
+  "stage": "13",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T11:19:27+00:00",
+  "model": "reference",
+  "validation": "train -> val; transfer rural<->urban",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E09b",
+  "name": "Explainability stability and subgroup explanations",
+  "question": "Are the explanations stable across seeds/folds and different across rural-urban and sectors?",
+  "stage": "E09b",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T12:14:45+00:00",
+  "model": "reference",
+  "validation": "permutation on val",
+  "hypothesis": "Group-level importance rankings are stable; capital and establishment groups dominate in every sector, ICT ranks lower.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

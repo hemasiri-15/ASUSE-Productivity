@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E12c",
+  "name": "Residual diagnostics",
+  "question": "Are residuals centred, homoscedastic and well calibrated across the prediction range?",
+  "stage": "E12c",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T10:50:17+00:00",
+  "model": "reference",
+  "validation": "train -> val",
+  "hypothesis": "Residuals show regression-to-the-mean at extremes (under-prediction of high, over-prediction of low productivity).",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

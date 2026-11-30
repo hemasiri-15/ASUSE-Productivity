@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E07b",
+  "name": "Repeated grouped CV and stability",
+  "question": "How stable are estimates across CV repeats, model seeds and alternative PSU splits?",
+  "stage": "E07b",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T09:01:49+00:00",
+  "model": "reference",
+  "validation": "3x5 grouped CV; 5 seeds; 3 dev re-splits",
+  "hypothesis": "Validation error varies little across seeds/splits relative to between-model differences.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

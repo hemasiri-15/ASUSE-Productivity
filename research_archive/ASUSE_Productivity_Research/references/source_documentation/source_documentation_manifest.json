@@ -1,0 +1,89 @@
+{
+    "created_utc": "2026-11-23T03:58:47.760155+00:00",
+    "files": [
+        {
+            "filename": "ASUSE_2023_24_Official_Variable_Dictionary.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/data/ASUSE_2023_24_Official_Variable_Dictionary.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_2023_24_Official_Variable_Dictionary.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "README_ASUSE_2324.pdf",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/data/official_docs/README_ASUSE_2324.pdf",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/README_ASUSE_2324.pdf",
+            "status": "copied"
+        },
+        {
+            "filename": "NSS_ASUSE_23_24_Layout_mult_post.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/data/official_docs/NSS_ASUSE_23_24_Layout_mult_post.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/NSS_ASUSE_23_24_Layout_mult_post.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Level_Audit.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Level_Audit.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Level_Audit.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Master_Dataset_Validation_Report.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Master_Dataset_Validation_Report.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Master_Dataset_Validation_Report.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_COMPLETE_DATA_AUDIT.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_COMPLETE_DATA_AUDIT.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_COMPLETE_DATA_AUDIT.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "verified_asuse_column_mapping.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/verified_asuse_column_mapping.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/verified_asuse_column_mapping.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Level_to_Block_Mapping.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Level_to_Block_Mapping.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Level_to_Block_Mapping.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Total_Item_Checks.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Total_Item_Checks.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Total_Item_Checks.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Productivity_Variable_Definitions.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Productivity_Variable_Definitions.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Productivity_Variable_Definitions.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Research_Variable_Dictionary.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Research_Variable_Dictionary.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Research_Variable_Dictionary.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Aggregation_Specification.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Aggregation_Specification.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Aggregation_Specification.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Survey_Weight_and_Design_Audit.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Survey_Weight_and_Design_Audit.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Survey_Weight_and_Design_Audit.xlsx",
+            "status": "copied"
+        },
+        {
+            "filename": "ASUSE_Sample_Selection_Report.xlsx",
+            "original_path": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/ASUSE_Sample_Selection_Report.xlsx",
+            "reference_copy": "/content/drive/MyDrive/ASUSE_Productivity_Research/references/source_documentation/ASUSE_Sample_Selection_Report.xlsx",
+            "status": "copied"
+        }
+    ]
+}

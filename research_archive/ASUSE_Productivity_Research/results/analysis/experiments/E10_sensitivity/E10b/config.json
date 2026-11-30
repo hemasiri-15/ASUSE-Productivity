@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E10b",
+  "name": "Target and sample sensitivity",
+  "question": "Are conclusions robust to target scale, zero/negative GVA, reference period, outliers and weight concentration?",
+  "stage": "E10b",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T12:45:39+00:00",
+  "model": "reference",
+  "validation": "train -> val; all labelled sensitivity",
+  "hypothesis": "Rankings are stable on asinh scale; raw-scale errors are dominated by a few very high productivity values.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

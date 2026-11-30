@@ -1,0 +1,14 @@
+{
+  "experiment_id": "FIN00",
+  "name": "Freeze final configuration",
+  "question": "Which single configuration goes to the test set?",
+  "stage": "16",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T12:50:26+00:00",
+  "model": "from E07a",
+  "validation": "dev only",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

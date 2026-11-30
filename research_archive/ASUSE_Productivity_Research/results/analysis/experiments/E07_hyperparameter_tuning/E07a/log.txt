@@ -1,0 +1,25 @@
+[2026-11-29T08:17:39+00:00] tuning subsample rows: 119978 of 303066
+[2026-11-29T08:17:53+00:00] ridge {'alpha': 303.9500495378172} cv wRMSE 0.7369
+[2026-11-29T08:18:13+00:00] ridge {'alpha': 9.439586682344961} cv wRMSE 0.7365
+[2026-11-29T08:18:27+00:00] ridge {'alpha': 730.6184576229048} cv wRMSE 0.739
+[2026-11-29T08:18:43+00:00] ridge {'alpha': 137.45360379202384} cv wRMSE 0.7362
+[2026-11-29T08:19:05+00:00] ridge {'alpha': 0.2653371533274167} cv wRMSE 0.7371
+[2026-11-29T08:19:16+00:00] ridge {'alpha': 2456.408448233333} cv wRMSE 0.7446
+[2026-11-29T08:19:29+00:00] ridge {'alpha': 266.15134115646794} cv wRMSE 0.7368
+[2026-11-29T08:19:43+00:00] ridge {'alpha': 344.57945022172186} cv wRMSE 0.7372
+[2026-11-29T08:27:54+00:00] lasso {'alpha': 0.00020906632330423253} cv wRMSE 0.7365
+[2026-11-29T08:29:07+00:00] lasso {'alpha': 0.001336487326218109} cv wRMSE 0.7428
+[2026-11-29T08:30:14+00:00] lasso {'alpha': 0.0008452692314939042} cv wRMSE 0.7398
+[2026-11-29T08:32:01+00:00] lasso {'alpha': 0.020744953807161622} cv wRMSE 0.7688
+[2026-11-29T08:33:25+00:00] lasso {'alpha': 0.004070640977962409} cv wRMSE 0.7539
+[2026-11-29T08:34:58+00:00] lasso {'alpha': 0.01139997852376961} cv wRMSE 0.762
+[2026-11-29T08:36:10+00:00] lasso {'alpha': 0.0012839127068151829} cv wRMSE 0.7425
+[2026-11-29T08:41:47+00:00] lasso {'alpha': 0.00036991062385859487} cv wRMSE 0.7371
+[2026-11-29T08:43:54+00:00] hgb {'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 400, 'l2_regularization': 0.0, 'max_iter': 400} cv wRMSE 0.6921
+[2026-11-29T08:45:05+00:00] hgb {'learning_rate': 0.1, 'max_leaf_nodes': 15, 'min_samples_leaf': 200, 'l2_regularization': 0.0, 'max_iter': 400} cv wRMSE 0.6946
+[2026-11-29T08:45:56+00:00] hgb {'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 50, 'l2_regularization': 10.0, 'max_iter': 200} cv wRMSE 0.6966
+[2026-11-29T08:47:12+00:00] hgb {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'min_samples_leaf': 400, 'l2_regularization': 10.0, 'max_iter': 200} cv wRMSE 0.6922
+[2026-11-29T08:48:28+00:00] hgb {'learning_rate': 0.06, 'max_leaf_nodes': 31, 'min_samples_leaf': 100, 'l2_regularization': 0.0, 'max_iter': 400} cv wRMSE 0.6949
+[2026-11-29T08:50:49+00:00] hgb {'learning_rate': 0.03, 'max_leaf_nodes': 63, 'min_samples_leaf': 200, 'l2_regularization': 10.0, 'max_iter': 400} cv wRMSE 0.6913
+[2026-11-29T08:52:08+00:00] hgb {'learning_rate': 0.06, 'max_leaf_nodes': 63, 'min_samples_leaf': 100, 'l2_regularization': 0.0, 'max_iter': 400} cv wRMSE 0.6947
+[2026-11-29T08:52:56+00:00] hgb {'learning_rate': 0.06, 'max_leaf_nodes': 15, 'min_samples_leaf': 100, 'l2_regularization': 10.0, 'max_iter': 200} cv wRMSE 0.6978

@@ -1,0 +1,2 @@
+[2026-11-29T09:17:59+00:00] reference model: hgb E07a (CV-selected on training folds)
+[2026-11-29T09:25:43+00:00] selected 37 of 41

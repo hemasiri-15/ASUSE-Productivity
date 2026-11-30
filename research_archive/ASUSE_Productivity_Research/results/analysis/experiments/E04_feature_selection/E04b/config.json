@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E04b",
+  "name": "Feature-selection methods",
+  "question": "Do different training-only selectors agree and do smaller sets generalise?",
+  "stage": "E04b",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T09:32:11+00:00",
+  "model": "MI / RFE-RF / CV-permutation -> reference",
+  "validation": "selection on train; evaluation on val",
+  "hypothesis": "A compact set (<=20 features) matches the full set within noise.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

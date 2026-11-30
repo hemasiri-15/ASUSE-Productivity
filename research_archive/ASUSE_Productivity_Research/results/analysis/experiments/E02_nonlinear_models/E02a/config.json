@@ -1,0 +1,14 @@
+{
+  "experiment_id": "E02a",
+  "name": "Model comparison",
+  "question": "How do model families compare out of sample (validation PSUs)?",
+  "stage": "06",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T07:40:27+00:00",
+  "model": "ridge, lasso, enet, hgb, rf, et",
+  "validation": "train -> val PSU-grouped; metric wRMSE",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "E21",
+  "description": "Residual and prediction error diagnostics using E19 HGB validation predictions",
+  "source_predictions": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/analysis/experiments/E19_algorithm_benchmark/E19_validation_predictions.parquet",
+  "source_experiment": "E19",
+  "analysis_sample": "Development validation subset",
+  "validation_rows": 37635,
+  "validation_psus": 1254,
+  "weighted_analysis": true,
+  "test_access": false,
+  "retraining": false,
+  "alignment_checks": {
+    "target": true,
+    "weight": true,
+    "psu_id": true
+  }
+}

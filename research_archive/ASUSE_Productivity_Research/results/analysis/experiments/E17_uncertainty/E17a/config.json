@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E17a",
+  "name": "Prediction intervals",
+  "question": "Do quantile/conformal intervals attain nominal coverage on unseen PSUs and subgroups?",
+  "stage": "E17a",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T11:46:01+00:00",
+  "model": "hgb quantile, split conformal, CQR",
+  "validation": "train -> val calibration half -> val evaluation half (PSU-disjoint)",
+  "hypothesis": "Unadjusted quantile intervals under-cover on new PSUs; conformal/CQR calibration restores near-nominal marginal coverage but not necessarily subgroup-conditional coverage.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

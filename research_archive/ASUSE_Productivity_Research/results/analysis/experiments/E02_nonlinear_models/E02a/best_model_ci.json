@@ -1,0 +1,9 @@
+{
+  "model": "hgb",
+  "weighted_fit": false,
+  "metric": "wRMSE",
+  "lo": 0.5760435182066794,
+  "hi": 0.7058438162492605,
+  "B": 200,
+  "kind": "PSU-cluster bootstrap percentile (not design-based)"
+}

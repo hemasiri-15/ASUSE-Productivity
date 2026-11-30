@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E13a",
+  "name": "Missing-data specifications",
+  "question": "Do conclusions depend on how structural missingness is handled?",
+  "stage": "E13a",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T08:05:34+00:00",
+  "model": "ridge, hgb",
+  "validation": "train -> val",
+  "hypothesis": "Missing indicators and native-NaN handling beat plain median imputation; ICT missingness is partly informative but must not be read as non-use.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

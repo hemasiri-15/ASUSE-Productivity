@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E16a",
+  "name": "Group-level generalisation",
+  "question": "Does the model transfer to unseen regions, and do sector-specific models beat a pooled model?",
+  "stage": "E16a",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T11:30:09+00:00",
+  "model": "reference",
+  "validation": "region-held-out (dev); sector-specific vs pooled (train->val)",
+  "hypothesis": "Region-held-out error exceeds PSU-held-out error; sector-specific models do not clearly beat pooled.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

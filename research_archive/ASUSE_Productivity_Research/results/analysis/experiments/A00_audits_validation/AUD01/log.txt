@@ -1,0 +1,32 @@
+[2026-11-29T07:33:14+00:00] {
+ "rows": 523775,
+ "cols": 84,
+ "size_mb": 22.29,
+ "sha256": "83fdbec8adee930028bb84eeb6315967df71cc9bd9892256f9dc218e533d7db2",
+ "expected": {
+  "rows": 523775,
+  "cols": 84,
+  "size_mb": 21.25
+ },
+ "matches_expected_shape": true,
+ "missing_required": [],
+ "sample_flag_present": true,
+ "prohibited_present_in_file(unused)": [
+  "gva_official",
+  "output_official",
+  "gva_per_worker_monthly",
+  "asinh_gva_per_worker",
+  "output_per_worker_monthly",
+  "workers_total",
+  "period_months",
+  "closed_days_266",
+  "acct_months_267"
+ ],
+ "candidate_predictors_missing": [],
+ "backup": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/analysis/checkpoints/feat_slim_backup_83fdbec8adee.parquet",
+ "ict_nan_counts": {
+  "uses_computer": 0,
+  "uses_internet": 0,
+  "ict_use_count": 363865
+ }
+}

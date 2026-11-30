@@ -1,0 +1,4 @@
+[2026-11-29T10:55:24+00:00]                               val_RMSE  val_wRMSE  val_R2
+split                                                    
+PSU-grouped                     0.6771     0.6448  0.5222
+random-row (DIAGNOSTIC ONLY)    0.6588     0.6024  0.5344

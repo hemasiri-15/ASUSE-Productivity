@@ -1,0 +1,12 @@
+{
+    "timestamp_utc": "2026-11-22T17:19:16.032590+00:00",
+    "sample_size": 504304,
+    "unique_psus": 16584,
+    "total_survey_weight": 74192873.93349999,
+    "kish_effective_sample_size": 82685.91770661797,
+    "kish_ess_ratio": 0.1639604637413504,
+    "top_1_percent_weight_share": 15.040012168286687,
+    "top_5_percent_weight_share": 34.69357979106084,
+    "largest_psu_weight_share": 0.3857063257267736,
+    "top_1_percent_psu_weight_share": 10.094448374938015
+}

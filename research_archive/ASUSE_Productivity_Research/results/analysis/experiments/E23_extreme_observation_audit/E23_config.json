@@ -1,0 +1,10 @@
+{
+  "experiment": "E23",
+  "description": "Audit of extreme validation prediction errors",
+  "source": "E22 saved ranked validation frame",
+  "extreme_definition": "Top 1 percent by weighted squared error",
+  "retraining": false,
+  "test_access": false,
+  "validation_rows": 37635,
+  "extreme_rows": 377
+}

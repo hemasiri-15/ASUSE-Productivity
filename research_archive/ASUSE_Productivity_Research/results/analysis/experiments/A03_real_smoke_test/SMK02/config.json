@@ -1,0 +1,14 @@
+{
+  "experiment_id": "SMK02",
+  "name": "Real-data smoke test",
+  "question": "Does the whole pipeline run end-to-end on a small real subset (train only)?",
+  "stage": "SMK",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T07:37:02+00:00",
+  "model": "ridge, hgb",
+  "hypothesis": "Loading, preprocessing, weighted metrics, save/reload and recovery all work on real data.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

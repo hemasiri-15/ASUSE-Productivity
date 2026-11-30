@@ -1,0 +1,34 @@
+{
+  "metrics": {
+    "test_MAE": 0.41227741683318936,
+    "test_RMSE": 0.6651134491453201,
+    "test_MedAE": 0.30929953261931953,
+    "test_R2": 0.5256204327785088,
+    "test_wMAE": 0.4170080249219839,
+    "test_wRMSE": 0.6343965274734672,
+    "test_wR2": 0.5758605764157301,
+    "test_wMedAE": 0.3141426088246684
+  },
+  "evaluation_utc": "2026-11-29T12:58:00+00:00",
+  "n_test": 100738,
+  "n_test_psus": 3317,
+  "intervals": {
+    "wRMSE": {
+      "metric": "wRMSE",
+      "lo": 0.6031614071043964,
+      "hi": 0.665991688914141,
+      "B": 200,
+      "kind": "PSU-cluster bootstrap percentile (not design-based)"
+    },
+    "wMAE": {
+      "metric": "wMAE",
+      "lo": 0.4087789143265628,
+      "hi": 0.4271953667193751,
+      "B": 200,
+      "kind": "PSU-cluster bootstrap percentile (not design-based)"
+    }
+  },
+  "synthetic": false,
+  "model_sha256": "f2579a74e434126a0c63ebcb8aa4a784a3380687b120560e321b8fa15a9fd97b",
+  "test_used_marker": "/content/drive/MyDrive/ASUSE_Productivity_Research/results/analysis/final_model/TEST_USED.json"
+}

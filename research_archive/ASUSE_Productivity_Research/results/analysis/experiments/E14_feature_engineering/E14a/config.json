@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E14a",
+  "name": "Declared feature engineering",
+  "question": "Do declared interaction/nonlinear features improve out-of-sample prediction?",
+  "stage": "E14a",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T08:09:26+00:00",
+  "model": "ridge, spline, hgb",
+  "validation": "train -> val; paired PSU bootstrap",
+  "hypothesis": "Interactions help linear models but add little to boosted trees (which learn them).",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

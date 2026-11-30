@@ -1,0 +1,9 @@
+[2026-11-29T07:40:29+00:00] features: 11 categorical, 30 numeric; train 303066 val 100500
+[2026-11-29T07:40:42+00:00] ridge weighted_fit val wRMSE 0.7049 val R2 0.4417 gap 0.0052
+[2026-11-29T07:40:55+00:00] ridge unweighted_fit val wRMSE 0.7045 val R2 0.4495 gap 0.0062
+[2026-11-29T07:48:08+00:00] lasso weighted_fit val wRMSE 0.7121 val R2 0.4287 gap 0.005
+[2026-11-29T07:55:11+00:00] enet weighted_fit val wRMSE 0.7086 val R2 0.435 gap 0.0047
+[2026-11-29T07:55:56+00:00] hgb weighted_fit val wRMSE 0.6436 val R2 0.5238 gap 0.0433
+[2026-11-29T07:56:40+00:00] hgb unweighted_fit val wRMSE 0.6339 val R2 0.5435 gap 0.0474
+[2026-11-29T07:58:36+00:00] rf weighted_fit val wRMSE 0.6876 val R2 0.4638 gap 0.0276
+[2026-11-29T08:02:35+00:00] et weighted_fit val wRMSE 0.6939 val R2 0.4568 gap 0.0283

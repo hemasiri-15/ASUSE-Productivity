@@ -1,0 +1,14 @@
+{
+  "experiment_id": "FIN01",
+  "name": "Final test evaluation",
+  "question": "Out-of-sample performance on untouched PSUs",
+  "stage": "17",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T12:55:29+00:00",
+  "model": "frozen",
+  "validation": "refit on train+val; scored once on test PSUs",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

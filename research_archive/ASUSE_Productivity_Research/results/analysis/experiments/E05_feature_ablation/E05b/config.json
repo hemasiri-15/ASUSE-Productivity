@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E05b",
+  "name": "Pairwise ablations and subgroup effects",
+  "question": "Which group combinations suffice, and do ICT/capital help particular subgroups?",
+  "stage": "E05b",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T09:52:43+00:00",
+  "model": "reference",
+  "validation": "train -> val; paired PSU bootstrap",
+  "hypothesis": "Establishment+capital recovers most of the all-groups performance; ICT adds little beyond establishment characteristics.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

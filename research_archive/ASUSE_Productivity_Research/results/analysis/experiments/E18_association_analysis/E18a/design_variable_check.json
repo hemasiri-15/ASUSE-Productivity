@@ -1,0 +1,10 @@
+{
+  "weight": true,
+  "psu_id": true,
+  "fsu": true,
+  "stratum": true,
+  "sub_stratum": true,
+  "nss_region": true,
+  "sector": true,
+  "note": "psu_id is a composite of sector|nss_region|stratum|sub_stratum|fsu built upstream; separate strata columns are not in the checkpoint unless True above. Design-based variance NOT implemented."
+}

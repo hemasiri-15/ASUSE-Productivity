@@ -1,0 +1,20 @@
+test_design_variance_matches_estproc (__main__.T.test_design_variance_matches_estproc) ... ok
+test_employment_structure (__main__.T.test_employment_structure) ... ok
+test_gva_formula_and_direction (__main__.T.test_gva_formula_and_direction) ... ok
+test_identifier_collisions (__main__.T.test_identifier_collisions) ... ok
+test_item_duplicate_handling (__main__.T.test_item_duplicate_handling) ... ok
+test_market_classification_truth_table (__main__.T.test_market_classification_truth_table) ... ok
+test_missing_vs_structural_zero (__main__.T.test_missing_vs_structural_zero) ... ok
+test_reference_period_normalisation (__main__.T.test_reference_period_normalisation) ... ok
+test_weight_consistency_and_joins (__main__.T.test_weight_consistency_and_joins) ... ok
+test_block_code_and_multiblock_parser (__main__.T2.test_block_code_and_multiblock_parser) ... ok
+test_confirmation_file_roundtrip (__main__.T2.test_confirmation_file_roundtrip) ... ok
+test_item_level_inference_multiblock (__main__.T2.test_item_level_inference_multiblock) ... ok
+test_level15_is_not_treated_as_item_level (__main__.T2.test_level15_is_not_treated_as_item_level) ... ok
+test_status_requires_equal_sets_and_readme_check (__main__.T2.test_status_requires_equal_sets_and_readme_check) ... ok
+test_wide_level_inference (__main__.T2.test_wide_level_inference) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.263s
+
+OK

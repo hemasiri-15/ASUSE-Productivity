@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E15a",
+  "name": "Random-row vs PSU-grouped split (diagnostic)",
+  "question": "How much does random-row splitting overstate generalisation relative to PSU-grouped evaluation?",
+  "stage": "E15a",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T10:51:54+00:00",
+  "model": "reference",
+  "validation": "DEV data only; 3 seeds each",
+  "hypothesis": "Random-row validation error is lower (optimistic) than PSU-grouped validation error because same-PSU rows leak across the split.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

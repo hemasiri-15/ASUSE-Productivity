@@ -1,0 +1,7 @@
+[2026-11-29T07:38:39+00:00]                                             baseline  val_RMSE  val_wRMSE  val_R2  val_wR2
+0                                       train median    0.9653     1.0235 -0.0261  -0.0800
+1                                    weighted median    0.9531     0.9950 -0.0003  -0.0207
+2              unweighted group mean: broad_activity    0.9408     0.9615  0.0254   0.0469
+3                 unweighted group mean: rural_urban    0.9476     0.9779  0.0113   0.0141
+4  unweighted group mean: broad_activityxrural_urban    0.9352     0.9460  0.0368   0.0773
+5                   simple OLS on asinh_assets_owned    0.9269     0.9593  0.0539   0.0513

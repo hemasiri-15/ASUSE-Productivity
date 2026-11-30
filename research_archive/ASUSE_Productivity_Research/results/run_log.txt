@@ -1,0 +1,41 @@
+[10:17:56] === Stage 1 inventory ===
+[10:17:56] inventory:
+ Level                                                     File  Expected_Rows  Actual_Rows  Columns Status
+     1 LEVEL - 01(Block 1  item 1503, 1508 of Block 15) (1).csv         537199       537199       21   PASS
+     2                              LEVEL - 02(Block 2) (1).csv         523775       523775       57   PASS
+     3                 LEVEL - 03 (Block 2_1, 2_2  2_3) (1).csv         523775       523775       34   PASS
+     4       LEVEL - 04 (Block 3 - section 3_1 to 3_14) (1).csv        2175580      2175580       17   PASS
+     5                             LEVEL - 05 (Block 4) (1).csv        3250787      3250787       16   PASS
+     6       LEVEL - 06 (Block 5 - section 5_1 to 5_14) (1).csv        2252820      2252820       17   PASS
+     7                             LEVEL - 07 (Block 6) (1).csv         124580       124580       16   PASS
+     8                      LEVEL - 08 (Block 7_1  7_2) (1).csv        1803432      1803432       16   PASS
+     9                             LEVEL - 09 (Block 8) (1).csv        1245483      1245483       22   PASS
+    10                             LEVEL - 10 (Block 9) (1).csv         463618       463618       16   PASS
+    11                            LEVEL - 11 (Block 10) (1).csv        3032903      3032903       19   PASS
+    12                            LEVEL - 12 (Block 11) (1).csv         114132       114132       17   PASS
+    13                          LEVEL - 13 (Block 11_1) (1).csv          36104        36104       16   PASS
+    14                            LEVEL - 14 (Block 12) (1).csv        1162601      1162601       16   PASS
+    15                            LEVEL - 15 (Block 13) (1).csv         159910       159910       38   PASS
+    16                            LEVEL - 16 (Block 14) (1).csv        1562796      1562796       16   PASS
+[10:17:56] Using official layout: /content/drive/MyDrive/ASUSE_Productivity_Research/data/official_docs/NSS_ASUSE_23_24_Layout_mult_post.xlsx
+[10:17:57] Official positional mapping completed: 354 columns across 16 levels.
+[10:17:57] === Stage 1-3 profile, grain, key integrity, block status ===
+[10:30:45] saved ASUSE_Level_Audit.xlsx
+[10:30:45] saved ASUSE_Level_to_Block_Mapping.xlsx
+[10:30:45] saved verified_asuse_column_mapping.xlsx
+[10:30:45] === Stage 3 genuine-total checks ===
+[10:34:14] saved ASUSE_Total_Item_Checks.xlsx
+[10:34:14] saved ASUSE_Research_Variable_Dictionary.xlsx
+[10:34:14] saved ASUSE_Productivity_Variable_Definitions.xlsx
+[10:34:14] === Stage 7 aggregation spec ===
+[10:34:14] saved ASUSE_Aggregation_Specification.xlsx
+[10:34:14] UNRESOLVED: column for audited_books_219 - no explicit verified official mapping
+[10:34:14] UNRESOLVED: column for msme_220 - no explicit verified official mapping
+[10:34:32] === Stage 4/8 eligibility + classification audit ===
+[10:34:41] === Stage 6 weights ===
+[10:34:45] saved ASUSE_Survey_Weight_and_Design_Audit.xlsx
+[10:36:47] === Stage 8 master build ===
+[10:37:47] saved ASUSE_Sample_Selection_Report.xlsx
+[10:42:28] master saved: (523775, 292)  (NOT research-ready until validation report is inspected)
+[10:42:28] === Stage 9 validation ===
+[10:44:33] saved ASUSE_Master_Dataset_Validation_Report.xlsx

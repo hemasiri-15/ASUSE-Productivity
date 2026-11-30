@@ -1,0 +1,30 @@
+{
+    "experiment_id": "EDA01",
+    "description": "Weighted and unweighted productivity descriptives",
+    "timestamp_utc": "2026-11-22T17:20:22.683848+00:00",
+    "dataset": "ASUSE 2023-24 primary productivity sample",
+    "sample_rows_loaded": 504304,
+    "outcome": "asinh_gva_per_worker",
+    "weight_variable": "weight",
+    "group_variables": [
+        "broad_activity",
+        "rural_urban",
+        "ownership_204",
+        "proprietor_gender",
+        "uses_computer",
+        "uses_internet"
+    ],
+    "weighted_statistics": [
+        "mean",
+        "standard_deviation",
+        "median",
+        "p90",
+        "p95"
+    ],
+    "unweighted_statistics": [
+        "mean",
+        "median",
+        "standard_deviation"
+    ],
+    "interpretation": "Descriptive associations; not causal estimates"
+}

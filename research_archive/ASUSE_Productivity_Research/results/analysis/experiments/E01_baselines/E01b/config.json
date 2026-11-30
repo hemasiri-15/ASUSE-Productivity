@@ -1,0 +1,15 @@
+{
+  "experiment_id": "E01b",
+  "name": "Extended baselines",
+  "question": "How do median, sector, location and simple-linear baselines perform?",
+  "stage": "E01b",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T07:38:38+00:00",
+  "model": "median / group mean / simple OLS",
+  "validation": "train -> val PSU-grouped",
+  "hypothesis": "Group-mean baselines capture a modest share of variance; any useful model must beat them on validation PSUs.",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

@@ -1,0 +1,9 @@
+[2026-11-29T07:37:53+00:00]                                           baseline  val_RMSE  val_wRMSE  val_R2  val_wR2
+0                            train unweighted mean    0.9529     0.9927 -0.0000  -0.0160
+1                              train weighted mean    0.9623     0.9849 -0.0198  -0.0001
+2                 weighted group mean: rural_urban    0.9654     0.9648 -0.0263   0.0404
+3              weighted group mean: broad_activity    0.9594     0.9484 -0.0136   0.0727
+4  weighted group mean: broad_activityxrural_urban    0.9572     0.9276 -0.0090   0.1129
+5                        weighted group mean: nic2    0.8880     0.8818  0.1317   0.1983
+6                  weighted group mean: nss_region    0.9319     0.9550  0.0436   0.0597
+7            ridge on rural_urban + broad_activity    0.9592     0.9320 -0.0131   0.1044

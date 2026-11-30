@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "fracs": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "n_psu": 16584,
+  "created_utc": "2026-11-29T07:36:19+00:00",
+  "sha256": "716c18579ad96a600f36b050c5961f2f6a436a8ff9cae8450125ac49759ec6db",
+  "note": "PSU-grouped; no PSU appears in two partitions"
+}

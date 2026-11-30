@@ -1,0 +1,1 @@
+[2026-11-29T09:01:49+00:00] reference: hgb {'learning_rate': 0.03, 'max_leaf_nodes': 63, 'min_samples_leaf': 200, 'l2_regularization': 10.0, 'max_iter': 400} E07a (CV-selected on training folds)

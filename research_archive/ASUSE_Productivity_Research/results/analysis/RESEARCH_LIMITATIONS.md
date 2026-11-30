@@ -1,0 +1,11 @@
+# Research limitations (standing)
+- Predictive/associational analysis only; no causal interpretation of any coefficient, importance, SHAP/ALE/PDP or ablation result.
+- Confidence/prediction intervals come from PSU-cluster bootstrap or conformal procedures; they are NOT design-based variance estimators (strata, FSU frame and finite-population corrections are not used).
+- Ordinary or PSU-cluster-robust standard errors in the association stage are labelled as such and are not survey-design-correct.
+- Ownership/proprietor-gender, inventory and ICT-count mappings are UNVERIFIED against the questionnaire until the variable-mapping register is signed off.
+- ICT items are structurally missing for many establishments; missingness is never zero-filled and is not interpreted as non-use. Results excluding or isolating ICT are reported separately.
+- Retransforming asinh predictions to levels is biased and only used in labelled raw-scale sensitivity checks.
+- Tree ensembles, Huber, spline, MLP, SVR and EBM are fitted on capped training subsamples (cap recorded per run); boosted libraries use ordinal-coded categoricals.
+- Single PSU-grouped train/validation/test partition (seed 42); split-stability is examined only within development data.
+- Weights are not trimmed in primary analyses; any trimming is a labelled sensitivity.
+- Literature review is partial (see references/literature/literature_review.xlsx, sheet not_yet_covered); no novelty claim is made.

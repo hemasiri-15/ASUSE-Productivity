@@ -1,0 +1,2 @@
+[2026-11-29T09:14:03+00:00] reference model: hgb E07a (CV-selected on training folds)
+[2026-11-29T09:14:25+00:00] FAILED: KeyboardInterrupt()

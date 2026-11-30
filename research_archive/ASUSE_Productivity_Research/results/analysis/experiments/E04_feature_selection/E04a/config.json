@@ -1,0 +1,14 @@
+{
+  "experiment_id": "E04a",
+  "name": "Feature selection",
+  "question": "Which features are stably selected (train only)?",
+  "stage": "09",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T09:17:58+00:00",
+  "model": "lasso stability selection -> reference model",
+  "validation": "20 PSU subsamples of train; threshold 0.6",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

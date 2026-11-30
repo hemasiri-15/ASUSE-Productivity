@@ -1,0 +1,13 @@
+{
+  "experiment_id": "SMK02i",
+  "name": "Simulated interruption",
+  "question": "Is an interrupted experiment preserved and resumed?",
+  "stage": "SMK",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T07:37:08+00:00",
+  "model": "none",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "AUD04",
+  "name": "PSU-grouped split",
+  "question": "Partition PSUs",
+  "stage": "04",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T07:36:19+00:00",
+  "model": "none",
+  "validation": "PSU-grouped 60/20/20, seed 42",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "E06a",
+  "name": "Interaction depth",
+  "question": "Do interactions add predictive value?",
+  "stage": "11",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T10:30:42+00:00",
+  "model": "hgb depth 1/2/3/None",
+  "validation": "train -> val",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

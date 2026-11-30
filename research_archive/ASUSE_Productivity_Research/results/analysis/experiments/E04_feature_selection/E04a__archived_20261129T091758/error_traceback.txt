@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/ASUSE_Productivity_Research/code/asuse_helpers.py", line 214, in experiment
+    yield ex
+  File "/tmp/ipykernel_542/2146834352.py", line 21, in <cell line: 0>
+    pipe = fit_pipe(make_pipe("lasso", cat, num, dict(alpha=alpha)), prep_frame(sub, cat, num), sub[TARGET].values, sub[WEIGHT].values)
+  File "/content/drive/MyDrive/ASUSE_Productivity_Research/code/asuse_helpers.py", line 455, in fit_pipe
+    pipe.fit(X, y, model__sample_weight=w); pipe.weights_applied = True; return pipe
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sklearn/base.py", line 1389, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/sklearn/pipeline.py", line 662, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sklearn/base.py", line 1389, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/sklearn/linear_model/_coordinate_descent.py", line 1080, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/sklearn/utils/_param_validation.py", line 189, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/sklearn/linear_model/_coordinate_descent.py", line 656, in enet_path
+    model = cd_fast.sparse_enet_coordinate_descent(
+        w=coef_,
+    ...<12 lines>...
+        positive=positive,
+    )
+KeyboardInterrupt

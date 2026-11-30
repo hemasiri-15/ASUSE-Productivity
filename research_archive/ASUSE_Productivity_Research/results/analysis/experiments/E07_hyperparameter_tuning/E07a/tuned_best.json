@@ -1,0 +1,12 @@
+{
+  "family": "hgb",
+  "params": {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 200,
+    "l2_regularization": 10.0,
+    "max_iter": 400
+  },
+  "selected_by": "lowest mean grouped-CV wRMSE on training rows",
+  "cv_score": 0.6913251458201494
+}

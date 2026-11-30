@@ -1,0 +1,14 @@
+{
+  "experiment_id": "E10a",
+  "name": "Sensitivity analyses",
+  "question": "Are findings robust to design choices?",
+  "stage": "15",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T12:30:40+00:00",
+  "model": "reference",
+  "validation": "train -> val; paired PSU bootstrap vs baseline",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

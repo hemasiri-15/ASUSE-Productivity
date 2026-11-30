@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+rclone.conf
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "E09a",
+  "name": "Explainability",
+  "question": "Which features/groups drive predictions (not causal)?",
+  "stage": "14",
+  "code_version": "v5.0",
+  "quick_mode": false,
+  "started_utc": "2026-11-29T11:52:09+00:00",
+  "model": "reference",
+  "validation": "permutation on validation",
+  "seed": 42,
+  "psu_variable": "psu_id",
+  "checkpoint_hash": "83fdbec8adee9300"
+}

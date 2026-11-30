@@ -1,0 +1,52 @@
+{
+  "rows_total": 523775,
+  "rows_primary": 504304,
+  "unique_psu": 16584,
+  "target_missing": 0,
+  "target_nonfinite": 0,
+  "target_quantiles": {
+    "0.0": -14.531234292703363,
+    "0.01": 7.073270435643367,
+    "0.05": 8.03268498138167,
+    "0.25": 9.2321018733318,
+    "0.5": 9.855347179960864,
+    "0.75": 10.308952661755404,
+    "0.95": 10.889304347406966,
+    "0.99": 11.383498832817255,
+    "1.0": 14.752663464548561
+  },
+  "weight_missing": 0,
+  "weight_le_zero": 0,
+  "weight_quantiles": {
+    "0.0": 1.0,
+    "0.01": 1.8,
+    "0.05": 5.2083,
+    "0.25": 32.2222,
+    "0.5": 73.89785,
+    "0.75": 155.0,
+    "0.95": 511.60650499999707,
+    "0.99": 1203.6817999999998,
+    "1.0": 33805.8039
+  },
+  "kish_ess": 82685.91770661797,
+  "kish_ratio": 0.1639604637413504,
+  "psu_size": {
+    "min": 1,
+    "median": 33.0,
+    "max": 207,
+    "singletons": 91
+  },
+  "weighted_mean": 9.576055773379077,
+  "unweighted_mean": 9.700671176081244,
+  "expected_from_EDA01": {
+    "rows": 504304,
+    "psus": 16584,
+    "weighted_mean": 9.576056,
+    "unweighted_mean": 9.700671
+  },
+  "matches_EDA01_counts": true,
+  "notes": [
+    "Kish ESS is a weight-dispersion diagnostic, not a design-based effective sample size.",
+    "Weights are not trimmed anywhere in primary analyses."
+  ]
+}
